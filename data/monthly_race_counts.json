@@ -1,55 +1,305 @@
 {
-  "totalRaces": 8314,
-  "source": "bingo_races_filtered.json",
+  "totalRaces": 13160,
+  "source": "all_bingo_activity.json.gz",
   "years": {
-    "2021": [
+    "2026": [
       {
         "month": "January",
-        "count": 0
+        "count": 17
       },
       {
         "month": "February",
-        "count": 0
+        "count": 35
       },
       {
         "month": "March",
-        "count": 1
+        "count": 26
       },
       {
         "month": "April",
-        "count": 1
+        "count": 31
       },
       {
         "month": "May",
-        "count": 2
+        "count": 16
       },
       {
         "month": "June",
-        "count": 4
+        "count": 16
       },
       {
         "month": "July",
-        "count": 2
+        "count": 99
       },
       {
         "month": "August",
-        "count": 0
+        "count": 110
       },
       {
         "month": "September",
-        "count": 0
+        "count": 224
       },
       {
         "month": "October",
-        "count": 0
+        "count": 136
       },
       {
         "month": "November",
-        "count": 0
+        "count": 14
       },
       {
         "month": "December",
-        "count": 1
+        "count": 0
+      }
+    ],
+    "2025": [
+      {
+        "month": "January",
+        "count": 2
+      },
+      {
+        "month": "February",
+        "count": 95
+      },
+      {
+        "month": "March",
+        "count": 166
+      },
+      {
+        "month": "April",
+        "count": 98
+      },
+      {
+        "month": "May",
+        "count": 63
+      },
+      {
+        "month": "June",
+        "count": 20
+      },
+      {
+        "month": "July",
+        "count": 88
+      },
+      {
+        "month": "August",
+        "count": 205
+      },
+      {
+        "month": "September",
+        "count": 80
+      },
+      {
+        "month": "October",
+        "count": 9
+      },
+      {
+        "month": "November",
+        "count": 14
+      },
+      {
+        "month": "December",
+        "count": 18
+      }
+    ],
+    "2024": [
+      {
+        "month": "January",
+        "count": 16
+      },
+      {
+        "month": "February",
+        "count": 36
+      },
+      {
+        "month": "March",
+        "count": 75
+      },
+      {
+        "month": "April",
+        "count": 13
+      },
+      {
+        "month": "May",
+        "count": 10
+      },
+      {
+        "month": "June",
+        "count": 10
+      },
+      {
+        "month": "July",
+        "count": 30
+      },
+      {
+        "month": "August",
+        "count": 206
+      },
+      {
+        "month": "September",
+        "count": 109
+      },
+      {
+        "month": "October",
+        "count": 12
+      },
+      {
+        "month": "November",
+        "count": 7
+      },
+      {
+        "month": "December",
+        "count": 5
+      }
+    ],
+    "2023": [
+      {
+        "month": "January",
+        "count": 19
+      },
+      {
+        "month": "February",
+        "count": 39
+      },
+      {
+        "month": "March",
+        "count": 35
+      },
+      {
+        "month": "April",
+        "count": 35
+      },
+      {
+        "month": "May",
+        "count": 44
+      },
+      {
+        "month": "June",
+        "count": 47
+      },
+      {
+        "month": "July",
+        "count": 133
+      },
+      {
+        "month": "August",
+        "count": 260
+      },
+      {
+        "month": "September",
+        "count": 108
+      },
+      {
+        "month": "October",
+        "count": 51
+      },
+      {
+        "month": "November",
+        "count": 17
+      },
+      {
+        "month": "December",
+        "count": 28
+      }
+    ],
+    "2022": [
+      {
+        "month": "January",
+        "count": 22
+      },
+      {
+        "month": "February",
+        "count": 16
+      },
+      {
+        "month": "March",
+        "count": 36
+      },
+      {
+        "month": "April",
+        "count": 17
+      },
+      {
+        "month": "May",
+        "count": 30
+      },
+      {
+        "month": "June",
+        "count": 67
+      },
+      {
+        "month": "July",
+        "count": 269
+      },
+      {
+        "month": "August",
+        "count": 197
+      },
+      {
+        "month": "September",
+        "count": 28
+      },
+      {
+        "month": "October",
+        "count": 31
+      },
+      {
+        "month": "November",
+        "count": 40
+      },
+      {
+        "month": "December",
+        "count": 26
+      }
+    ],
+    "2021": [
+      {
+        "month": "January",
+        "count": 16
+      },
+      {
+        "month": "February",
+        "count": 16
+      },
+      {
+        "month": "March",
+        "count": 12
+      },
+      {
+        "month": "April",
+        "count": 21
+      },
+      {
+        "month": "May",
+        "count": 13
+      },
+      {
+        "month": "June",
+        "count": 85
+      },
+      {
+        "month": "July",
+        "count": 207
+      },
+      {
+        "month": "August",
+        "count": 94
+      },
+      {
+        "month": "September",
+        "count": 52
+      },
+      {
+        "month": "October",
+        "count": 21
+      },
+      {
+        "month": "November",
+        "count": 37
+      },
+      {
+        "month": "December",
+        "count": 8
       }
     ],
     "2020": [
@@ -71,35 +321,35 @@
       },
       {
         "month": "May",
-        "count": 15
+        "count": 24
       },
       {
         "month": "June",
-        "count": 28
+        "count": 62
       },
       {
         "month": "July",
-        "count": 9
+        "count": 121
       },
       {
         "month": "August",
-        "count": 14
+        "count": 236
       },
       {
         "month": "September",
-        "count": 11
+        "count": 138
       },
       {
         "month": "October",
-        "count": 1
+        "count": 27
       },
       {
         "month": "November",
-        "count": 0
+        "count": 23
       },
       {
         "month": "December",
-        "count": 0
+        "count": 16
       }
     ],
     "2019": [

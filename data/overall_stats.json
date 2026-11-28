@@ -1,9 +1,9 @@
 {
-  "source": "bingo_races_filtered.json",
-  "totalRaces": 8314,
-  "totalPlayerResults": 41469,
-  "uniquePlayers": 1090,
-  "averageEntrantsPerRace": 4.987851816213616,
+  "source": "all_bingo_activity.json.gz",
+  "totalRaces": 13160,
+  "totalPlayerResults": 58249,
+  "uniquePlayers": 1246,
+  "averageEntrantsPerRace": 4.4262158054711245,
   "mostEntrantsInRace": 73,
   "mostEntrantsRace": {
     "raceId": 203214,
@@ -12,51 +12,71 @@
     "date": "2017-09-11T09:19",
     "raceUrl": "http://www.speedrunslive.com/races/result/203214"
   },
-  "completions": 33285,
-  "forfeits": 8184,
-  "completionRate": 0.80264776097808,
-  "totalTimeSeconds": 193576826,
-  "normalRaceCount": 5908,
-  "normalFinishCount": 26198,
-  "averageNormalFinishSeconds": 6067.922207802122,
-  "averageNormalFinishTime": "1:41:08",
-  "normalWinnerCount": 5908,
-  "averageNormalWinnerSeconds": 5101.276404874746,
-  "averageNormalWinnerTime": "1:25:01",
-  "normalBingoBlanks": 4332,
-  "normalBingoBlanksV7Plus": 2948,
+  "completions": 47943,
+  "forfeits": 10306,
+  "completionRate": 0.8230699239471923,
+  "totalTimeSeconds": 271571015,
+  "normalRaceCount": 10496,
+  "normalFinishCount": 39970,
+  "averageNormalFinishSeconds": 5816.82334250688,
+  "averageNormalFinishTime": "1:36:57",
+  "normalWinnerCount": 10491,
+  "averageNormalWinnerSeconds": 4946.356210084835,
+  "averageNormalWinnerTime": "1:22:26",
+  "normalBingoBlanks": 5020,
+  "normalBingoBlanksV7Plus": 3673,
   "raceTypes": [
     {
       "type": "normal",
-      "count": 5908
+      "count": 10496
     },
     {
       "type": "short",
-      "count": 2148
+      "count": 2180
     },
     {
       "type": "blackout",
-      "count": 137
+      "count": 169
+    },
+    {
+      "type": "anti",
+      "count": 95
+    },
+    {
+      "type": "shortest",
+      "count": 63
     },
     {
       "type": "child",
-      "count": 50
+      "count": 54
     },
     {
       "type": "double",
       "count": 41
     },
     {
-      "type": "anti",
-      "count": 11
+      "type": "team",
+      "count": 21
     },
     {
       "type": "Challenge",
-      "count": 8
+      "count": 15
     },
     {
       "type": "Hex",
-      "count": 6
+      "count": 7
+    },
+    {
+      "type": "hell",
+      "count": 7
+    },
+    {
+      "type": "exploration",
+      "count": 4
+    },
+    {
+      "type": "BQ",
+      "count": 2
     },
     {
       "type": "logicless",
@@ -73,6 +93,10 @@
     {
       "type": "adult",
       "count": 1
+    },
+    {
+      "type": "normal NTSC-U",
+      "count": 1
     }
   ],
   "raceVersions": [
@@ -82,7 +106,7 @@
     },
     {
       "version": "6",
-      "count": 1180
+      "count": 1181
     },
     {
       "version": "4",
@@ -93,8 +117,28 @@
       "count": 873
     },
     {
+      "version": "10.1",
+      "count": 855
+    },
+    {
+      "version": "10.2",
+      "count": 854
+    },
+    {
       "version": "8.4",
       "count": 553
+    },
+    {
+      "version": "10.6",
+      "count": 539
+    },
+    {
+      "version": "10.5.1",
+      "count": 530
+    },
+    {
+      "version": "10.4",
+      "count": 521
     },
     {
       "version": "9.3",
@@ -109,12 +153,24 @@
       "count": 483
     },
     {
+      "version": "10.5",
+      "count": 438
+    },
+    {
+      "version": "10.0",
+      "count": 353
+    },
+    {
       "version": "8.5",
       "count": 315
     },
     {
       "version": "9.1",
       "count": 306
+    },
+    {
+      "version": "10.3.2",
+      "count": 279
     },
     {
       "version": "8.3",
@@ -130,7 +186,11 @@
     },
     {
       "version": "5",
-      "count": 162
+      "count": 163
+    },
+    {
+      "version": "10.3.1",
+      "count": 144
     },
     {
       "version": "2",
@@ -141,8 +201,24 @@
       "count": 100
     },
     {
+      "version": "beta0.9.6.3-j",
+      "count": 80
+    },
+    {
+      "version": "Unknown",
+      "count": 79
+    },
+    {
       "version": "9.4",
       "count": 77
+    },
+    {
+      "version": "beta0.9.6.1-j",
+      "count": 64
+    },
+    {
+      "version": "beta0.9.6.2-j",
+      "count": 59
     },
     {
       "version": "7",
@@ -150,7 +226,7 @@
     },
     {
       "version": "c1",
-      "count": 48
+      "count": 49
     },
     {
       "version": "beta0.9.5.0",
@@ -161,6 +237,14 @@
       "count": 46
     },
     {
+      "version": "10.3",
+      "count": 42
+    },
+    {
+      "version": "9.5.1",
+      "count": 28
+    },
+    {
       "version": "beta9.3",
       "count": 28
     },
@@ -169,7 +253,7 @@
       "count": 20
     },
     {
-      "version": "9.5.1",
+      "version": "beta0.9.6.0-j",
       "count": 20
     },
     {
@@ -177,32 +261,48 @@
       "count": 19
     },
     {
-      "version": "beta0.9.6.0-j",
-      "count": 17
-    },
-    {
-      "version": "beta0.9.6.1-j",
-      "count": 12
-    },
-    {
-      "version": "10.1",
-      "count": 11
-    },
-    {
       "version": "1.1",
       "count": 8
     },
     {
-      "version": "beta0.9.6.3-j",
-      "count": 6
+      "version": "challenge",
+      "count": 7
     },
     {
       "version": "h1",
-      "count": 6
+      "count": 7
+    },
+    {
+      "version": "hell",
+      "count": 7
     },
     {
       "version": "9.5",
       "count": 5
+    },
+    {
+      "version": "c1.1b",
+      "count": 3
+    },
+    {
+      "version": "BQ",
+      "count": 2
+    },
+    {
+      "version": "4.1",
+      "count": 1
+    },
+    {
+      "version": "v10.1",
+      "count": 1
+    },
+    {
+      "version": "v10.2",
+      "count": 1
+    },
+    {
+      "version": "v10.3.2",
+      "count": 1
     }
   ]
 }
