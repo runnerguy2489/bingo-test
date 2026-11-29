@@ -263,11 +263,17 @@ async function loadPlayerProfile() {
     function calculateStats(races, username) {
         const player = {
             bingosEntered: 0, completions: 0, forfeits: 0, wins: 0, top3Finishes: 0,
-            totalTimeSeconds: 0, times: [], blanks: 0, snipes: 0, sniped: 0
+            totalTimeSeconds: 0, times: [], blanks: 0, snipes: 0, sniped: 0,
+            bestTimeRaceUrl: null, worstTimeRaceUrl: null
         };
 
         races.forEach(race => {
             const timedPlayers = [];
+            const raceUrl = race.raceUrl || (typeof race.raceId === "number"
+                ? "http://www.speedrunslive.com/races/result/" + race.raceId
+                : (typeof race.raceId === "string" && race.raceId
+                    ? "https://racetime.gg/oot/" + race.raceId
+                    : ""));
             (race.players || []).forEach(result => {
                 if (!result || typeof result.username !== "string" || !result.username.trim()) return;
                 if (result.username !== username) {
@@ -287,6 +293,14 @@ async function loadPlayerProfile() {
                 player.completions++;
                 player.totalTimeSeconds += result.timeSeconds;
                 player.times.push(result.timeSeconds);
+                if (player.bestTimeSeconds === undefined || player.bestTimeSeconds === null || result.timeSeconds < player.bestTimeSeconds) {
+                    player.bestTimeSeconds = result.timeSeconds;
+                    player.bestTimeRaceUrl = raceUrl || null;
+                }
+                if (player.worstTimeSeconds === undefined || player.worstTimeSeconds === null || result.timeSeconds > player.worstTimeSeconds) {
+                    player.worstTimeSeconds = result.timeSeconds;
+                    player.worstTimeRaceUrl = raceUrl || null;
+                }
                 timedPlayers.push({ username: result.username, timeSeconds: result.timeSeconds });
                 if (isBlankRowCol(result.rowCol)) player.blanks++;
             });
@@ -318,9 +332,19 @@ async function loadPlayerProfile() {
         player.completionPercent = player.bingosEntered ? player.completions / player.bingosEntered * 100 : 0;
         return player;
     }
-    function statCard(parent, label, value) {
+    function statCard(parent, label, value, href = null) {
         const card = el("div", "profile-stat-card");
-        card.append(el("div", "profile-stat-label", label), el("div", "profile-stat-value", value));
+        const valueNode = el("div", "profile-stat-value");
+        if (href && value !== "—") {
+            const link = el("a", "player-stats-race-link", value);
+            link.href = href;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            valueNode.appendChild(link);
+        } else {
+            valueNode.textContent = value;
+        }
+        card.append(el("div", "profile-stat-label", label), valueNode);
         parent.appendChild(card);
     }
 
@@ -709,15 +733,15 @@ async function loadPlayerProfile() {
             ["Wins", number(stats.wins)],
             ["Top 3 Finishes", number(stats.top3Finishes)],
             ["Total Time", formatDuration(stats.totalTimeSeconds)],
-            ["Best Time", formatDuration(stats.bestTimeSeconds)],
-            ["Worst Time", formatDuration(stats.worstTimeSeconds)],
+            ["Best Time", formatDuration(stats.bestTimeSeconds), stats.bestTimeRaceUrl],
+            ["Worst Time", formatDuration(stats.worstTimeSeconds), stats.worstTimeRaceUrl],
             ["Average Time", formatDuration(stats.averageTimeSeconds)],
             ["Median Time", formatDuration(stats.medianTimeSeconds)],
             ["Blanks", number(stats.blanks)],
             ["Snipes", number(stats.snipes)],
             ["Sniped", number(stats.sniped)]
         ];
-        statValues.forEach(([label, value]) => statCard(statGrid, label, value));
+        statValues.forEach(([label, value, href]) => statCard(statGrid, label, value, href));
         overview.appendChild(statGrid);
         drawTopItems(overview, entries);
         results.appendChild(overview);
