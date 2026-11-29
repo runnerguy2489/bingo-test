@@ -14,6 +14,7 @@ async function loadOverallPlayerStats() {
 
     const columns = [
         { key: "player", label: "Player", type: "text", defaultVisible: true },
+        { key: "lastActiveDate", label: "Last Active", type: "date", defaultVisible: true },
         { key: "bingosEntered", label: "Bingos\nEntered", type: "number", defaultVisible: true },
         { key: "completions", label: "Completions", type: "number", defaultVisible: true },
         { key: "forfeits", label: "Forfeits", type: "number", defaultVisible: true },
@@ -214,6 +215,7 @@ async function loadOverallPlayerStats() {
                 ? player.wins / player.bingosEntered * 100
                 : 0;
         }
+        if (key === "lastActiveDate") return player.lastActiveDate ?? null;
         return player[key] ?? null;
     }
 
@@ -223,6 +225,11 @@ async function loadOverallPlayerStats() {
         if (column.percent) return percent(value);
         if (column.type === "duration") return formatDuration(value);
         if (column.type === "number") return number(value);
+        if (column.type === "date") {
+            if (!value) return "—";
+            const [year, month, day] = value.split("-");
+            return month + "/" + day + "/" + year;
+        }
         return String(value ?? "");
     }
 
@@ -243,7 +250,7 @@ async function loadOverallPlayerStats() {
         if (valueA === null && valueB === null) return 0;
 
         let comparison;
-        if (criterion.key === "player") {
+        if (criterion.key === "player" || criterion.key === "lastActiveDate") {
             comparison = String(valueA).localeCompare(String(valueB), undefined, {
                 sensitivity: "base",
                 numeric: true
@@ -289,6 +296,7 @@ async function loadOverallPlayerStats() {
             if (!playerMap.has(username)) {
                 playerMap.set(username, {
                     player: username,
+                    lastActiveDate: null,
                     bingosEntered: 0,
                     completions: 0,
                     forfeits: 0,
@@ -320,6 +328,10 @@ async function loadOverallPlayerStats() {
 
                 playerResultCount++;
                 const player = getPlayer(result.username);
+                const raceDate = getRaceDateISO(race);
+                if (raceDate && (!player.lastActiveDate || raceDate > player.lastActiveDate)) {
+                    player.lastActiveDate = raceDate;
+                }
                 player.bingosEntered++;
 
                 if (!isValidTime(result.timeSeconds)) {
