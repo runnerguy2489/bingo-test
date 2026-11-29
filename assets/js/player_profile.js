@@ -126,8 +126,8 @@ async function loadPlayerProfile() {
     }
 
     function initializeTimeFilters() {
-        selectedEndDate = requestedEnd && /^\\d{4}-\\d{2}-\\d{2}$/.test(requestedEnd) ? requestedEnd : getTodayISO();
-        if (requestedStart && /^\\d{4}-\\d{2}-\\d{2}$/.test(requestedStart)) selectedStartDate = requestedStart;
+        selectedEndDate = requestedEnd && /^\d{4}-\d{2}-\d{2}$/.test(requestedEnd) ? requestedEnd : getTodayISO();
+        if (requestedStart && /^\d{4}-\d{2}-\d{2}$/.test(requestedStart)) selectedStartDate = requestedStart;
         selectedTimePreset = ["30", "90", "year", "ytd", "all"].includes(requestedPreset)
             ? requestedPreset : (requestedStart || requestedEnd ? "custom" : "all");
         startDateInput.value = selectedStartDate;
