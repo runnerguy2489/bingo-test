@@ -1105,3 +1105,21 @@ h2 {
     .player-stats-controls { grid-template-columns: 1fr; }
     .player-stats-time-group, .player-stats-column-details { grid-column: 1; }
 }
+
+
+/* Compact Last Active column and linked best/worst race times */
+.player-stats-table th[data-column-key="lastActiveDate"],
+.player-stats-table td[data-column-key="lastActiveDate"] {
+    width: 105px;
+    min-width: 105px;
+    max-width: 105px;
+    white-space: nowrap;
+}
+.player-stats-race-link {
+    color: #d6b85c;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.player-stats-race-link:hover {
+    color: #f0d77d;
+}
