@@ -219,6 +219,18 @@ async function loadOverallPlayerStats() {
         return player[key] ?? null;
     }
 
+    function buildPlayerProfileUrl(username) {
+        const params = new URLSearchParams();
+        params.set("player", username);
+        params.set("type", selectedType);
+        [...selectedVersions].sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }))
+            .forEach(version => params.append("version", version));
+        params.set("start", selectedStartDate);
+        params.set("end", selectedEndDate);
+        params.set("preset", selectedTimePreset);
+        return "player_profile.html?" + params.toString();
+    }
+
     function formatCell(player, column) {
         const value = getValue(player, column.key);
 
@@ -693,6 +705,11 @@ async function loadOverallPlayerStats() {
                     formatCell(player, column)
                 );
                 cell.dataset.columnKey = column.key;
+                if (column.key === "player" && player.username) {
+                    const link = makeElement("a", "player-stats-profile-link", player.username);
+                    link.href = buildPlayerProfileUrl(player.username);
+                    cell.replaceChildren(link);
+                }
                 if (column.key === "bestTimeSeconds" && player.bestTimeRaceUrl && player.bestTimeSeconds !== null) {
                     const link = makeElement("a", "player-stats-race-link", formatDuration(player.bestTimeSeconds));
                     link.href = player.bestTimeRaceUrl;
