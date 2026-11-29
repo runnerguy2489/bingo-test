@@ -133,8 +133,7 @@ async function loadOverallPlayerStats() {
 
     function applyTimePreset(preset) {
         const today = getTodayISO();
-        const dates = raceData.map(getRaceDateISO).filter(Boolean).sort();
-        const earliest = dates[0] || EARLIEST_BINGO_DATE;
+        const earliest = EARLIEST_BINGO_DATE;
 
         selectedTimePreset = preset;
         selectedEndDate = today;
