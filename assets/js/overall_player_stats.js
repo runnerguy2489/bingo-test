@@ -268,7 +268,7 @@ async function loadOverallPlayerStats() {
         const filteredRaces = raceData.filter(race => {
             const typeMatches = selectedType === "all" ||
                 normalizeType(race.type) === normalizeType(selectedType);
-            const versionMatches = selectedVersions.has(String(race.version));
+            const versionMatches = selectedVersions.has(String(race.version).trim());
 
             // All Time remains unbounded for career totals.
             if (selectedTimePreset === "all") {
