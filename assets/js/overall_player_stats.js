@@ -64,10 +64,40 @@ async function loadOverallPlayerStats() {
     }
 
     function getRaceDateISO(race) {
-        const date = race?.date;
-        if (typeof date !== "string") return "";
-        const match = date.match(/^\d{4}-\d{2}-\d{2}/);
-        return match ? match[0] : "";
+        const candidates = [
+            race?.date,
+            race?.dateOriginal,
+            race?.startTime,
+            race?.startedAt,
+            race?.startDate,
+            race?.raceDate,
+            race?.race?.date
+        ];
+
+        for (const value of candidates) {
+            if (typeof value !== "string" || !value.trim()) continue;
+
+            const isoMatch = value.match(/^(\d{4}-\d{2}-\d{2})/);
+            if (isoMatch) return isoMatch[1];
+
+            // Some older race exports store dates as M/D/YYYY instead of ISO.
+            const slashMatch = value.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+            if (slashMatch) {
+                const month = Number(slashMatch[1]);
+                const day = Number(slashMatch[2]);
+                const year = Number(slashMatch[3]);
+                const parsed = new Date(year, month - 1, day);
+                if (parsed.getFullYear() === year &&
+                    parsed.getMonth() === month - 1 &&
+                    parsed.getDate() === day) {
+                    return year + "-" +
+                        String(month).padStart(2, "0") + "-" +
+                        String(day).padStart(2, "0");
+                }
+            }
+        }
+
+        return "";
     }
 
     function addDaysToISO(dateISO, days) {
@@ -238,11 +268,12 @@ async function loadOverallPlayerStats() {
         const playerMap = new Map();
         const filteredRaces = raceData.filter(race => {
             const raceDate = getRaceDateISO(race);
+            const dateMatches = raceDate
+                ? raceDate >= selectedStartDate && raceDate <= selectedEndDate
+                : selectedTimePreset === "all";
             return (selectedType === "all" || race.type === selectedType) &&
                 selectedVersions.has(String(race.version)) &&
-                raceDate &&
-                raceDate >= selectedStartDate &&
-                raceDate <= selectedEndDate;
+                dateMatches;
         });
 
         function getPlayer(username) {
