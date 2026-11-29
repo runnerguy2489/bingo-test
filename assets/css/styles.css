@@ -940,3 +940,87 @@ h2 {
         grid-column: 1;
     }
 }
+
+
+/* Overall player stats time filter */
+.player-stats-controls {
+    grid-template-columns: minmax(180px, 220px) minmax(140px, 0.7fr) minmax(300px, 1.5fr);
+    align-items: start;
+}
+.player-stats-time-group {
+    min-width: 0;
+}
+.player-stats-time-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+.player-stats-time-preset {
+    appearance: none;
+    padding: 7px 10px;
+    color: #cccccc;
+    background: #303030;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.player-stats-time-preset:hover {
+    color: #ffffff;
+    background: #484848;
+}
+.player-stats-time-preset.active {
+    color: #171717;
+    background: #c5a64b;
+    border-color: #c5a64b;
+}
+.player-stats-date-inputs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+}
+.player-stats-date-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #bbbbbb;
+    font-size: 12px;
+}
+.player-stats-date-input {
+    width: 100%;
+    min-width: 0;
+    min-height: 38px;
+    padding: 7px 8px;
+    color: #eeeeee;
+    color-scheme: dark;
+    background: #303030;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    font: inherit;
+}
+.player-stats-date-input:focus-visible {
+    outline: 2px solid #c5a64b;
+    outline-offset: 1px;
+}
+@media (max-width: 900px) {
+    .player-stats-controls {
+        grid-template-columns: minmax(150px, 0.7fr) minmax(0, 1.3fr);
+    }
+    .player-stats-time-group {
+        grid-column: 1 / -1;
+    }
+}
+@media (max-width: 650px) {
+    .player-stats-controls {
+        grid-template-columns: 1fr;
+    }
+    .player-stats-time-group,
+    .player-stats-column-details {
+        grid-column: 1;
+    }
+    .player-stats-date-inputs {
+        grid-template-columns: 1fr 1fr;
+    }
+}
