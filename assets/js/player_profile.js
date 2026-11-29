@@ -779,18 +779,19 @@ async function loadPlayerProfile() {
         }));
         playerNames = [...names].sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base", numeric: true }));
 
-        const availableTypes = new Set(raceData.map(race => race.type));
-        if (!availableTypes.has(selectedType)) selectedType = [...availableTypes][0] || "all";
+        const availableTypes = [...new Set(raceData.map(race => race.type))];
+        selectedType = availableTypes.find(type => normalizeType(type) === normalizeType(selectedType)) || availableTypes.find(type => normalizeType(type) === "normal") || availableTypes[0] || "all";
         typeSelect.value = selectedType;
         const availableVersions = getVersionsForType();
+        const availableVersionKeys = new Set(availableVersions.map(normalizeVersion));
         selectedVersions = new Set(requestedVersions.length
-            ? requestedVersions.filter(version => availableVersions.includes(version))
+            ? requestedVersions.map(normalizeVersion).filter(version => availableVersionKeys.has(version))
             : availableVersions);
         renderVersions();
         initializeTimeFilters();
-        if (requestedPlayer && playerNames.includes(requestedPlayer)) {
-            selectedPlayer = requestedPlayer;
-            playerInput.value = requestedPlayer;
+        if (requestedPlayer) {
+            const matchedPlayer = playerNames.find(name => name.trim().toLowerCase() === requestedPlayer.trim().toLowerCase());
+            if (matchedPlayer) { selectedPlayer = matchedPlayer; playerInput.value = matchedPlayer; }
         }
 
         playerInput.addEventListener("focus", renderSuggestions);
