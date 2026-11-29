@@ -151,8 +151,11 @@ async function loadOverallPlayerStats() {
             case "ytd":
                 selectedStartDate = today.slice(0, 4) + "-01-01";
                 break;
+            case "all":
+                selectedStartDate = EARLIEST_BINGO_DATE;
+                break;
             default:
-                selectedStartDate = earliest;
+                selectedStartDate = EARLIEST_BINGO_DATE;
                 selectedTimePreset = "all";
                 break;
         }
@@ -791,6 +794,10 @@ async function loadOverallPlayerStats() {
 
         selectedVersions = new Set(getVersionsForSelectedType());
         buildControls();
+        // Ensure the initial date input reflects the initialized All Time range.
+        if (startDateInput) startDateInput.value = selectedStartDate;
+        if (endDateInput) endDateInput.value = selectedEndDate;
+        updateTimePresetButtons();
         refresh();
     } catch (error) {
         container.replaceChildren(
