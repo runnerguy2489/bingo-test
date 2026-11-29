@@ -1123,6 +1123,15 @@ h2 {
 .player-stats-race-link:hover {
     color: #f0d77d;
 }
+.player-stats-profile-link {
+    color: #d6b85c;
+    text-decoration: none;
+    text-underline-offset: 2px;
+}
+.player-stats-profile-link:hover {
+    color: #f0d77d;
+    text-decoration: underline;
+}
 
 /* Player profile date range controls */
 .profile-time-controls {
