@@ -227,8 +227,7 @@ async function loadOverallPlayerStats() {
         if (column.type === "number") return number(value);
         if (column.type === "date") {
             if (!value) return "—";
-            const [year, month, day] = value.split("-");
-            return month + "/" + day + "/" + year;
+            return value;
         }
         return String(value ?? "");
     }
@@ -310,7 +309,9 @@ async function loadOverallPlayerStats() {
                     blanks: 0,
                     snipes: 0,
                     sniped: 0,
-                    times: []
+                    times: [],
+                    bestTimeRaceUrl: null,
+                    worstTimeRaceUrl: null
                 });
             }
             return playerMap.get(username);
@@ -320,6 +321,11 @@ async function loadOverallPlayerStats() {
 
         filteredRaces.forEach(race => {
             const timedPlayers = [];
+            const raceUrl = race.raceUrl || (typeof race.raceId === "number"
+                ? "http://www.speedrunslive.com/races/result/" + race.raceId
+                : (typeof race.raceId === "string" && race.raceId
+                    ? "https://racetime.gg/oot/" + race.raceId
+                    : ""));
 
             (race.players || []).forEach(result => {
                 if (!result || typeof result.username !== "string" || !result.username.trim()) {
@@ -349,6 +355,14 @@ async function loadOverallPlayerStats() {
                 player.completions++;
                 player.totalTimeSeconds += time;
                 player.times.push(time);
+                if (player.bestTimeSeconds === null || time < player.bestTimeSeconds) {
+                    player.bestTimeSeconds = time;
+                    player.bestTimeRaceUrl = raceUrl || null;
+                }
+                if (player.worstTimeSeconds === null || time > player.worstTimeSeconds) {
+                    player.worstTimeSeconds = time;
+                    player.worstTimeRaceUrl = raceUrl || null;
+                }
                 timedPlayers.push({ username: result.username, timeSeconds: time });
 
                 if (isBlankRowCol(result.rowCol)) {
@@ -678,6 +692,19 @@ async function loadOverallPlayerStats() {
                     column.key === "player" ? "player-stats-name" : "",
                     formatCell(player, column)
                 );
+                if (column.key === "bestTimeSeconds" && player.bestTimeRaceUrl && player.bestTimeSeconds !== null) {
+                    const link = makeElement("a", "player-stats-race-link", formatDuration(player.bestTimeSeconds));
+                    link.href = player.bestTimeRaceUrl;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    cell.replaceChildren(link);
+                } else if (column.key === "worstTimeSeconds" && player.worstTimeRaceUrl && player.worstTimeSeconds !== null) {
+                    const link = makeElement("a", "player-stats-race-link", formatDuration(player.worstTimeSeconds));
+                    link.href = player.worstTimeRaceUrl;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    cell.replaceChildren(link);
+                }
                 row.appendChild(cell);
             });
             tbody.appendChild(row);
