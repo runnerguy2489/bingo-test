@@ -156,10 +156,13 @@ async function loadPlayerProfile() {
         updateTimePresetButtons();
     }
 
+    function normalizeType(value) { return String(value ?? "").trim().toLowerCase(); }
+    function normalizeVersion(value) { return String(value ?? "").trim(); }
+
     function racesForFilters() {
         return raceData.filter(race => {
-            const typeMatches = selectedType === "all" || race.type === selectedType;
-            const versionMatches = selectedVersions.has(String(race.version));
+            const typeMatches = selectedType === "all" || normalizeType(race.type) === normalizeType(selectedType);
+            const versionMatches = selectedVersions.has(normalizeVersion(race.version));
             const date = getRaceDateISO(race);
             return typeMatches && versionMatches && date &&
                 selectedStartDate <= date && date <= selectedEndDate;
@@ -168,8 +171,8 @@ async function loadPlayerProfile() {
 
     function getVersionsForType() {
         return [...new Set(raceData
-            .filter(race => selectedType === "all" || race.type === selectedType)
-            .map(race => String(race.version)))]
+            .filter(race => selectedType === "all" || normalizeType(race.type) === normalizeType(selectedType))
+            .map(race => normalizeVersion(race.version)))]
             .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }));
     }
 
