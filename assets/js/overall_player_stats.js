@@ -35,6 +35,12 @@ async function loadOverallPlayerStats() {
     let players = [];
     let selectedType = "normal";
     let selectedVersions = new Set();
+    let selectedStartDate = "";
+    let selectedEndDate = "";
+    let selectedTimePreset = "all";
+    let timePresetButtons = [];
+    let startDateInput = null;
+    let endDateInput = null;
     let visibleColumns = new Set(
         columns.filter(column => column.defaultVisible).map(column => column.key)
     );
@@ -50,6 +56,91 @@ async function loadOverallPlayerStats() {
         value === null ||
         value === undefined ||
         (typeof value === "string" && ["", "---"].includes(value.trim()));
+
+    function getTodayISO() {
+        const now = new Date();
+        const local = new Date(now.getTime() - now.getTimezoneOffset() * 60000);
+        return local.toISOString().slice(0, 10);
+    }
+
+    function getRaceDateISO(race) {
+        const date = race?.date;
+        if (typeof date !== "string") return "";
+        const match = date.match(/^\d{4}-\d{2}-\d{2}/);
+        return match ? match[0] : "";
+    }
+
+    function addDaysToISO(dateISO, days) {
+        const date = new Date(dateISO + "T12:00:00");
+        date.setDate(date.getDate() + days);
+        const year = date.getFullYear();
+        const month = String(date.getMonth() + 1).padStart(2, "0");
+        const day = String(date.getDate()).padStart(2, "0");
+        return year + "-" + month + "-" + day;
+    }
+
+    function subtractOneYear(dateISO) {
+        const [year, month, day] = dateISO.split("-").map(Number);
+        const targetYear = year - 1;
+        const target = new Date(targetYear, month - 1, day);
+        if (target.getMonth() !== month - 1) {
+            target.setDate(0);
+        }
+        return [
+            target.getFullYear(),
+            String(target.getMonth() + 1).padStart(2, "0"),
+            String(target.getDate()).padStart(2, "0")
+        ].join("-");
+    }
+
+    function updateTimePresetButtons() {
+        timePresetButtons.forEach(button => {
+            const active = button.dataset.preset === selectedTimePreset;
+            button.classList.toggle("active", active);
+            button.setAttribute("aria-pressed", String(active));
+        });
+    }
+
+    function applyTimePreset(preset) {
+        const today = getTodayISO();
+        const dates = raceData.map(getRaceDateISO).filter(Boolean).sort();
+        const earliest = dates[0] || today;
+
+        selectedTimePreset = preset;
+        selectedEndDate = today;
+
+        switch (preset) {
+            case "30":
+                selectedStartDate = addDaysToISO(today, -29);
+                break;
+            case "90":
+                selectedStartDate = addDaysToISO(today, -89);
+                break;
+            case "year":
+                selectedStartDate = subtractOneYear(today);
+                break;
+            case "ytd":
+                selectedStartDate = today.slice(0, 4) + "-01-01";
+                break;
+            default:
+                selectedStartDate = earliest;
+                selectedTimePreset = "all";
+                break;
+        }
+
+        if (startDateInput) startDateInput.value = selectedStartDate;
+        if (endDateInput) endDateInput.value = selectedEndDate;
+        updateTimePresetButtons();
+        currentPage = 1;
+        refresh();
+    }
+
+    function applyInitialAllTimeRange() {
+        const dates = raceData.map(getRaceDateISO).filter(Boolean).sort();
+        selectedStartDate = dates[0] || getTodayISO();
+        selectedEndDate = getTodayISO();
+        selectedTimePreset = "all";
+    }
 
     function formatDuration(totalSeconds) {
         if (totalSeconds === null || totalSeconds === undefined || !Number.isFinite(Number(totalSeconds))) {
@@ -145,10 +236,14 @@ async function loadOverallPlayerStats() {
 
     function calculatePlayerStats() {
         const playerMap = new Map();
-        const filteredRaces = raceData.filter(race =>
-            (selectedType === "all" || race.type === selectedType) &&
-            selectedVersions.has(String(race.version))
-        );
+        const filteredRaces = raceData.filter(race => {
+            const raceDate = getRaceDateISO(race);
+            return (selectedType === "all" || race.type === selectedType) &&
+                selectedVersions.has(String(race.version)) &&
+                raceDate &&
+                raceDate >= selectedStartDate &&
+                raceDate <= selectedEndDate;
+        });
 
         function getPlayer(username) {
             if (!playerMap.has(username)) {
@@ -284,6 +379,56 @@ async function loadOverallPlayerStats() {
         const versionOptions = makeElement("div", "player-stats-version-options");
         versionGroup.append(versionHeading, versionOptions);
 
+        const timeGroup = makeElement("div", "player-stats-control-group player-stats-time-group");
+        const timeHeading = makeElement("div", "player-stats-control-label", "Time");
+        const presetContainer = makeElement("div", "player-stats-time-presets");
+        const presets = [
+            ["30", "Past 30 Days"],
+            ["90", "Past 90 Days"],
+            ["year", "Past Year"],
+            ["ytd", "YTD"],
+            ["all", "All Time"]
+        ];
+
+        timePresetButtons = presets.map(([preset, label]) => {
+            const button = makeElement("button", "player-stats-time-preset", label);
+            button.type = "button";
+            button.dataset.preset = preset;
+            button.addEventListener("click", () => applyTimePreset(preset));
+            presetContainer.appendChild(button);
+            return button;
+        });
+
+        const dateInputs = makeElement("div", "player-stats-date-inputs");
+        const startField = makeElement("label", "player-stats-date-field", "Start date");
+        startDateInput = makeElement("input", "player-stats-date-input");
+        startDateInput.type = "date";
+        startDateInput.value = selectedStartDate;
+        startDateInput.addEventListener("change", () => {
+            selectedStartDate = startDateInput.value;
+            selectedTimePreset = "custom";
+            updateTimePresetButtons();
+            currentPage = 1;
+            refresh();
+        });
+        startField.appendChild(startDateInput);
+
+        const endField = makeElement("label", "player-stats-date-field", "End date");
+        endDateInput = makeElement("input", "player-stats-date-input");
+        endDateInput.type = "date";
+        endDateInput.value = selectedEndDate;
+        endDateInput.addEventListener("change", () => {
+            selectedEndDate = endDateInput.value;
+            selectedTimePreset = "custom";
+            updateTimePresetButtons();
+            currentPage = 1;
+            refresh();
+        });
+        endField.appendChild(endDateInput);
+        dateInputs.append(startField, endField);
+
+        timeGroup.append(timeHeading, presetContainer, dateInputs);
+
         const columnGroup = makeElement("details", "player-stats-column-details");
         columnGroup.open = true;
         const columnSummary = makeElement("summary", "", "Choose columns");
@@ -308,7 +453,8 @@ async function loadOverallPlayerStats() {
         });
 
         columnGroup.append(columnSummary, columnOptions);
-        controls.append(typeGroup, versionGroup, columnGroup);
+        controls.append(typeGroup, versionGroup, timeGroup, columnGroup);
+        updateTimePresetButtons();
 
         container.replaceChildren(controls);
         renderVersionOptions();
@@ -584,6 +730,8 @@ async function loadOverallPlayerStats() {
         if (!raceData.length) {
             throw new Error("The race data file does not contain any usable races.");
         }
+
+        applyInitialAllTimeRange();
 
         const availableTypes = new Set(raceData.map(race => race.type));
         if (!availableTypes.has(selectedType)) {
