@@ -85,11 +85,17 @@ async function loadOverallPlayerStats() {
         }
 
         // Older exports may contain dates like 11/7/2010 19:00.
-        const match = text.match(/^(\\d{1,2})\\/(\\d{1,2})\\/(\\d{4})/);
-        if (match) {
-            return match[3] + "-" +
-                String(Number(match[1])).padStart(2, "0") + "-" +
-                String(Number(match[2])).padStart(2, "0");
+        const dateParts = text.split("/");
+        if (dateParts.length >= 3) {
+            const month = Number(dateParts[0]);
+            const day = Number(dateParts[1]);
+            const year = Number(dateParts[2].slice(0, 4));
+            if (year >= 1000 && month >= 1 && month <= 12 &&
+                day >= 1 && day <= 31) {
+                return String(year).padStart(4, "0") + "-" +
+                    String(month).padStart(2, "0") + "-" +
+                    String(day).padStart(2, "0");
+            }
         }
         return "";
     }
