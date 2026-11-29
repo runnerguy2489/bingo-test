@@ -63,16 +63,35 @@ async function loadOverallPlayerStats() {
         return local.toISOString().slice(0, 10);
     }
 
+    const EARLIEST_BINGO_DATE = "2010-11-07";
+
+    function normalizeType(value) {
+        return String(value ?? "").trim().toLowerCase();
+    }
+
     function getRaceDateISO(race) {
-        // Take the ISO date portion directly; avoid timezone parsing.
-        const value = race?.date;
+        const value = race?.date ?? race?.dateOriginal;
         if (value === null || value === undefined) return "";
-        const date = String(value).trim().slice(0, 10);
-        return date.length === 10 &&
-            date[4] === "-" && date[7] === "-" &&
-            [...date].every((char, index) =>
+        const text = String(value).trim();
+
+        // ISO date strings are preferred and can be compared directly.
+        const iso = text.slice(0, 10);
+        if (iso.length === 10 &&
+            iso[4] === "-" && iso[7] === "-" &&
+            [...iso].every((char, index) =>
                 index === 4 || index === 7 || (char >= "0" && char <= "9")
-            ) ? date : "";
+            )) {
+            return iso;
+        }
+
+        // Older exports may contain dates like 11/7/2010 19:00.
+        const match = text.match(/^(\\d{1,2})\\/(\\d{1,2})\\/(\\d{4})/);
+        if (match) {
+            return match[3] + "-" +
+                String(Number(match[1])).padStart(2, "0") + "-" +
+                String(Number(match[2])).padStart(2, "0");
+        }
+        return "";
     }
 
     function addDaysToISO(dateISO, days) {
@@ -109,7 +128,7 @@ async function loadOverallPlayerStats() {
     function applyTimePreset(preset) {
         const today = getTodayISO();
         const dates = raceData.map(getRaceDateISO).filter(Boolean).sort();
-        const earliest = dates[0] || today;
+        const earliest = dates[0] || EARLIEST_BINGO_DATE;
 
         selectedTimePreset = preset;
         selectedEndDate = today;
@@ -141,8 +160,7 @@ async function loadOverallPlayerStats() {
     }
 
     function applyInitialAllTimeRange() {
-        const dates = raceData.map(getRaceDateISO).filter(Boolean).sort();
-        selectedStartDate = dates[0] || getTodayISO();
+        selectedStartDate = EARLIEST_BINGO_DATE;
         selectedEndDate = getTodayISO();
         selectedTimePreset = "all";
     }
@@ -242,7 +260,8 @@ async function loadOverallPlayerStats() {
     function calculatePlayerStats() {
         const playerMap = new Map();
         const filteredRaces = raceData.filter(race => {
-            const typeMatches = selectedType === "all" || race.type === selectedType;
+            const typeMatches = selectedType === "all" ||
+                normalizeType(race.type) === normalizeType(selectedType);
             const versionMatches = selectedVersions.has(String(race.version));
 
             // All Time remains unbounded for career totals.
@@ -477,8 +496,9 @@ async function loadOverallPlayerStats() {
     function getVersionsForSelectedType() {
         return [...new Set(
             raceData
-                .filter(race => selectedType === "all" || race.type === selectedType)
-                .map(race => String(race.version))
+                .filter(race => selectedType === "all" ||
+                    normalizeType(race.type) === normalizeType(selectedType))
+                .map(race => String(race.version).trim())
         )].sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }));
     }
 
@@ -759,9 +779,9 @@ async function loadOverallPlayerStats() {
 
         applyInitialAllTimeRange();
 
-        const availableTypes = new Set(raceData.map(race => race.type));
-        if (!availableTypes.has(selectedType)) {
-            selectedType = raceTypes.find(type => availableTypes.has(type.value))?.value || "normal";
+        const availableTypes = new Set(raceData.map(race => normalizeType(race.type)));
+        if (!availableTypes.has(normalizeType(selectedType))) {
+            selectedType = raceTypes.find(type => availableTypes.has(normalizeType(type.value)))?.value || "normal";
         }
 
         selectedVersions = new Set(getVersionsForSelectedType());
