@@ -6,6 +6,14 @@ async function loadPlayerProfile() {
     const versionsContainer = document.getElementById("profile-versions");
     const status = document.getElementById("profile-status");
     const results = document.getElementById("profile-results");
+    const presetContainer = document.getElementById("profile-time-presets");
+    const startDateInput = document.getElementById("profile-start-date");
+    const endDateInput = document.getElementById("profile-end-date");
+    const EARLIEST_BINGO_DATE = "2010-11-07";
+    let selectedStartDate = EARLIEST_BINGO_DATE;
+    let selectedEndDate = "";
+    let selectedTimePreset = "all";
+    let timePresetButtons = [];
 
     const number = value => Number(value || 0).toLocaleString();
     const isValidTime = value => typeof value === "number" && Number.isFinite(value);
@@ -51,11 +59,101 @@ async function loadPlayerProfile() {
     let selectedType = "normal";
     let selectedVersions = new Set();
 
+    function getTodayISO() {
+        const now = new Date();
+        const local = new Date(now.getTime() - now.getTimezoneOffset() * 60000);
+        return local.toISOString().slice(0, 10);
+    }
+
+    function getRaceDateISO(race) {
+        const text = String(race?.date ?? race?.dateOriginal ?? "").trim();
+        const iso = text.slice(0, 10);
+        if (iso.length === 10 && iso[4] === "-" && iso[7] === "-") return iso;
+        const parts = text.split("/");
+        if (parts.length >= 3) {
+            const month = Number(parts[0]), day = Number(parts[1]), year = Number(parts[2].slice(0, 4));
+            if (year >= 1000 && month >= 1 && month <= 12 && day >= 1 && day <= 31) {
+                return String(year).padStart(4, "0") + "-" + String(month).padStart(2, "0") + "-" + String(day).padStart(2, "0");
+            }
+        }
+        return "";
+    }
+
+    function addDaysToISO(dateISO, days) {
+        const date = new Date(dateISO + "T12:00:00");
+        date.setDate(date.getDate() + days);
+        return date.getFullYear() + "-" + String(date.getMonth() + 1).padStart(2, "0") + "-" + String(date.getDate()).padStart(2, "0");
+    }
+
+    function subtractOneYear(dateISO) {
+        const [year, month, day] = dateISO.split("-").map(Number);
+        const target = new Date(year - 1, month - 1, day);
+        if (target.getMonth() !== month - 1) target.setDate(0);
+        return target.getFullYear() + "-" + String(target.getMonth() + 1).padStart(2, "0") + "-" + String(target.getDate()).padStart(2, "0");
+    }
+
+    function updateTimePresetButtons() {
+        timePresetButtons.forEach(button => {
+            const active = button.dataset.preset === selectedTimePreset;
+            button.classList.toggle("active", active);
+            button.setAttribute("aria-pressed", String(active));
+        });
+    }
+
+    function applyTimePreset(preset) {
+        const today = getTodayISO();
+        selectedTimePreset = preset;
+        selectedEndDate = today;
+        if (preset === "30") selectedStartDate = addDaysToISO(today, -29);
+        else if (preset === "90") selectedStartDate = addDaysToISO(today, -89);
+        else if (preset === "year") selectedStartDate = subtractOneYear(today);
+        else if (preset === "ytd") selectedStartDate = today.slice(0, 4) + "-01-01";
+        else {
+            selectedStartDate = EARLIEST_BINGO_DATE;
+            selectedTimePreset = "all";
+        }
+        startDateInput.value = selectedStartDate;
+        endDateInput.value = selectedEndDate;
+        updateTimePresetButtons();
+        renderProfile();
+    }
+
+    function initializeTimeFilters() {
+        selectedEndDate = getTodayISO();
+        startDateInput.value = selectedStartDate;
+        endDateInput.value = selectedEndDate;
+        const presets = [["30", "Past 30 Days"], ["90", "Past 90 Days"], ["year", "Past Year"], ["ytd", "YTD"], ["all", "All Time"]];
+        timePresetButtons = presets.map(([preset, label]) => {
+            const button = el("button", "player-stats-time-preset", label);
+            button.type = "button";
+            button.dataset.preset = preset;
+            button.addEventListener("click", () => applyTimePreset(preset));
+            presetContainer.appendChild(button);
+            return button;
+        });
+        startDateInput.addEventListener("change", () => {
+            selectedStartDate = startDateInput.value;
+            selectedTimePreset = "custom";
+            updateTimePresetButtons();
+            renderProfile();
+        });
+        endDateInput.addEventListener("change", () => {
+            selectedEndDate = endDateInput.value;
+            selectedTimePreset = "custom";
+            updateTimePresetButtons();
+            renderProfile();
+        });
+        updateTimePresetButtons();
+    }
+
     function racesForFilters() {
-        return raceData.filter(race =>
-            (selectedType === "all" || race.type === selectedType) &&
-            selectedVersions.has(String(race.version))
-        );
+        return raceData.filter(race => {
+            const typeMatches = selectedType === "all" || race.type === selectedType;
+            const versionMatches = selectedVersions.has(String(race.version));
+            const date = getRaceDateISO(race);
+            return typeMatches && versionMatches && date &&
+                selectedStartDate <= date && date <= selectedEndDate;
+        });
     }
 
     function getVersionsForType() {
@@ -646,6 +744,7 @@ async function loadPlayerProfile() {
         typeSelect.value = selectedType;
         selectedVersions = new Set(getVersionsForType());
         renderVersions();
+        initializeTimeFilters();
 
         playerInput.addEventListener("focus", renderSuggestions);
         playerInput.addEventListener("input", () => {
