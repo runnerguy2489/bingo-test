@@ -721,12 +721,18 @@ async function loadPlayerProfile() {
         });
 
         const stats = calculateStats(races, selectedPlayer);
+        const lastActiveDate = entries
+            .map(entry => getRaceDateISO(entry.race))
+            .filter(Boolean)
+            .sort()
+            .pop() || "—";
         status.textContent = `${selectedPlayer} · ${number(entries.length)} race entries · ${number(races.length)} races included by filters`;
 
         const overview = el("div", "profile-overview-layout");
         const statGrid = el("div", "profile-stat-grid");
         const statValues = [
             ["Bingos Entered", number(stats.bingosEntered)],
+            ["Last Active", lastActiveDate],
             ["Completed", number(stats.completions)],
             ["Forfeits", number(stats.forfeits)],
             ["Completion Percentage", stats.completionPercent.toFixed(2) + "%"],
