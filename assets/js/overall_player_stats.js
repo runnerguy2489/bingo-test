@@ -706,7 +706,7 @@ async function loadOverallPlayerStats() {
                 );
                 cell.dataset.columnKey = column.key;
                 if (column.key === "player" && player.player) {
-                    const link = makeElement("a", "player-stats-race-link", player.player);
+                    const link = makeElement("a", "player-stats-profile-link", player.player);
                     link.href = buildPlayerProfileUrl(player.player);
                     cell.replaceChildren(link);
                 }
