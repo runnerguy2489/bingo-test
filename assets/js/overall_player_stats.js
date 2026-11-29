@@ -64,40 +64,11 @@ async function loadOverallPlayerStats() {
     }
 
     function getRaceDateISO(race) {
-        const candidates = [
-            race?.date,
-            race?.dateOriginal,
-            race?.startTime,
-            race?.startedAt,
-            race?.startDate,
-            race?.raceDate,
-            race?.race?.date
-        ];
-
-        for (const value of candidates) {
-            if (typeof value !== "string" || !value.trim()) continue;
-
-            const isoMatch = value.match(/^(\d{4}-\d{2}-\d{2})/);
-            if (isoMatch) return isoMatch[1];
-
-            // Some older race exports store dates as M/D/YYYY instead of ISO.
-            const slashMatch = value.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})/);
-            if (slashMatch) {
-                const month = Number(slashMatch[1]);
-                const day = Number(slashMatch[2]);
-                const year = Number(slashMatch[3]);
-                const parsed = new Date(year, month - 1, day);
-                if (parsed.getFullYear() === year &&
-                    parsed.getMonth() === month - 1 &&
-                    parsed.getDate() === day) {
-                    return year + "-" +
-                        String(month).padStart(2, "0") + "-" +
-                        String(day).padStart(2, "0");
-                }
-            }
-        }
-
-        return "";
+        // Take the ISO date portion directly; avoid timezone parsing.
+        const value = race?.date;
+        if (value === null || value === undefined) return "";
+        const date = String(value).trim().slice(0, 10);
+        return /^\\d{4}-\\d{2}-\\d{2}$/.test(date) ? date : "";
     }
 
     function addDaysToISO(dateISO, days) {
@@ -267,13 +238,20 @@ async function loadOverallPlayerStats() {
     function calculatePlayerStats() {
         const playerMap = new Map();
         const filteredRaces = raceData.filter(race => {
+            const typeMatches = selectedType === "all" || race.type === selectedType;
+            const versionMatches = selectedVersions.has(String(race.version));
+
+            // All Time remains unbounded for career totals.
+            if (selectedTimePreset === "all") {
+                return typeMatches && versionMatches;
+            }
+
             const raceDate = getRaceDateISO(race);
-            const dateMatches = raceDate
-                ? raceDate >= selectedStartDate && raceDate <= selectedEndDate
-                : selectedTimePreset === "all";
-            return (selectedType === "all" || race.type === selectedType) &&
-                selectedVersions.has(String(race.version)) &&
-                dateMatches;
+            const dateRangeValid = selectedStartDate && selectedEndDate &&
+                selectedStartDate <= selectedEndDate;
+            return typeMatches && versionMatches && dateRangeValid &&
+                raceDate >= selectedStartDate &&
+                raceDate <= selectedEndDate;
         });
 
         function getPlayer(username) {
