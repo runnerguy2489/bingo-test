@@ -1024,3 +1024,30 @@ h2 {
         grid-template-columns: 1fr 1fr;
     }
 }
+
+
+/* Refined three-column player-stat filter layout */
+.player-stats-controls {
+    grid-template-columns: minmax(180px, 210px) minmax(175px, 195px) minmax(340px, 1fr);
+}
+.player-stats-version-list {
+    align-content: start;
+    gap: 9px 12px;
+}
+@media (max-width: 820px) {
+    .player-stats-controls {
+        grid-template-columns: minmax(150px, 0.7fr) minmax(0, 1.3fr);
+    }
+    .player-stats-time-group {
+        grid-column: 1 / -1;
+    }
+}
+@media (max-width: 650px) {
+    .player-stats-controls {
+        grid-template-columns: 1fr;
+    }
+    .player-stats-time-group,
+    .player-stats-column-details {
+        grid-column: 1;
+    }
+}
