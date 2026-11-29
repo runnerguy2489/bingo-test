@@ -1051,3 +1051,12 @@ h2 {
         grid-column: 1;
     }
 }
+
+@media (min-width: 821px) and (max-width: 900px) {
+    .player-stats-controls {
+        grid-template-columns: minmax(160px, 200px) minmax(160px, 185px) minmax(300px, 1fr);
+    }
+    .player-stats-time-group {
+        grid-column: auto;
+    }
+}
