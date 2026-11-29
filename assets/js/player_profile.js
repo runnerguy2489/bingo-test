@@ -55,8 +55,15 @@ async function loadPlayerProfile() {
 
     let raceData = [];
     let playerNames = [];
+    const profileParams = new URLSearchParams(window.location.search);
+    const requestedPlayer = profileParams.get("player") || "";
+    const requestedType = profileParams.get("type") || "";
+    const requestedVersions = profileParams.getAll("version");
+    const requestedStart = profileParams.get("start") || "";
+    const requestedEnd = profileParams.get("end") || "";
+    const requestedPreset = profileParams.get("preset") || "";
     let selectedPlayer = "";
-    let selectedType = "normal";
+    let selectedType = requestedType || "normal";
     let selectedVersions = new Set();
 
     function getTodayISO() {
@@ -119,7 +126,10 @@ async function loadPlayerProfile() {
     }
 
     function initializeTimeFilters() {
-        selectedEndDate = getTodayISO();
+        selectedEndDate = requestedEnd && /^\\d{4}-\\d{2}-\\d{2}$/.test(requestedEnd) ? requestedEnd : getTodayISO();
+        if (requestedStart && /^\\d{4}-\\d{2}-\\d{2}$/.test(requestedStart)) selectedStartDate = requestedStart;
+        selectedTimePreset = ["30", "90", "year", "ytd", "all"].includes(requestedPreset)
+            ? requestedPreset : (requestedStart || requestedEnd ? "custom" : "all");
         startDateInput.value = selectedStartDate;
         endDateInput.value = selectedEndDate;
         const presets = [["30", "Past 30 Days"], ["90", "Past 90 Days"], ["year", "Past Year"], ["ytd", "YTD"], ["all", "All Time"]];
@@ -772,9 +782,16 @@ async function loadPlayerProfile() {
         const availableTypes = new Set(raceData.map(race => race.type));
         if (!availableTypes.has(selectedType)) selectedType = [...availableTypes][0] || "all";
         typeSelect.value = selectedType;
-        selectedVersions = new Set(getVersionsForType());
+        const availableVersions = getVersionsForType();
+        selectedVersions = new Set(requestedVersions.length
+            ? requestedVersions.filter(version => availableVersions.includes(version))
+            : availableVersions);
         renderVersions();
         initializeTimeFilters();
+        if (requestedPlayer && playerNames.includes(requestedPlayer)) {
+            selectedPlayer = requestedPlayer;
+            playerInput.value = requestedPlayer;
+        }
 
         playerInput.addEventListener("focus", renderSuggestions);
         playerInput.addEventListener("input", () => {
