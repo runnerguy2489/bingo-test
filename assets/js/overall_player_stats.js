@@ -729,6 +729,12 @@ async function loadOverallPlayerStats() {
         const response = await fetch("data/player_race_data.json");
         if (!response.ok) throw new Error("Could not load player_race_data.json.");
 
+        const datesResponse = await fetch("data/player_race_dates.json");
+        if (!datesResponse.ok) {
+            throw new Error("Could not load player_race_dates.json.");
+        }
+        const raceDates = await datesResponse.json();
+
         const data = await response.json();
         if (!Array.isArray(data.races)) {
             throw new Error('The JSON file does not contain a "races" array.');
@@ -739,6 +745,13 @@ async function loadOverallPlayerStats() {
             typeof race.type === "string" &&
             Array.isArray(race.players)
         );
+
+        // The compact race dataset omits dates. Restore them from the
+        // parallel raceId -> date index before applying any date filters.
+        raceData.forEach(race => {
+            const date = raceDates[String(race.raceId)];
+            if (date) race.date = date;
+        });
 
         if (!raceData.length) {
             throw new Error("The race data file does not contain any usable races.");
