@@ -1,3 +1,13 @@
+function canonicalPlayerName(name, aliases) {
+    let current = String(name ?? "");
+    const seen = new Set();
+    while (Object.prototype.hasOwnProperty.call(aliases, current) && !seen.has(current)) {
+        seen.add(current);
+        current = String(aliases[current]);
+    }
+    return current;
+}
+
 async function loadOverallPlayerStats() {
     const container = document.getElementById("overall-player-stats");
     const pageSize = 100;
@@ -830,6 +840,15 @@ async function loadOverallPlayerStats() {
             typeof race.type === "string" &&
             Array.isArray(race.players)
         );
+
+        const aliasesResponse = await fetch("data/player_aliases.json");
+        if (!aliasesResponse.ok) throw new Error("Could not load player_aliases.json.");
+        const aliases = await aliasesResponse.json();
+        raceData.forEach(race => race.players.forEach(result => {
+            if (result && typeof result.username === "string") {
+                result.username = canonicalPlayerName(result.username, aliases);
+            }
+        }));
 
         // The compact race dataset omits dates. Restore them from the
         // parallel raceId -> date index before applying any date filters.
