@@ -324,9 +324,11 @@ async function loadOverallPlayerStats() {
         });
 
         function getPlayer(username) {
-            if (!playerMap.has(username)) {
-                playerMap.set(username, {
-                    player: username,
+            // Match the case-insensitive unique-player definition used by Overall Stats.
+            const playerKey = username.trim().toLocaleLowerCase();
+            if (!playerMap.has(playerKey)) {
+                playerMap.set(playerKey, {
+                    player: username.trim(),
                     lastActiveDate: null,
                     bingosEntered: 0,
                     completions: 0,
@@ -346,7 +348,7 @@ async function loadOverallPlayerStats() {
                     worstTimeRaceUrl: null
                 });
             }
-            return playerMap.get(username);
+            return playerMap.get(playerKey);
         }
 
         let playerResultCount = 0;
