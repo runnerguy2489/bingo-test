@@ -47,8 +47,7 @@
     "beta0.9.6.1-j",
     "beta0.9.6.2-j",
     "beta0.9.6.3-j",
-    "hell",
-    "v10.3.2"
+    "hell"
   ],
   "raceCounts": {
     "normal_1": 20,
@@ -157,19 +156,19 @@
     "anti_10.1": 1,
     "exploration_10.1": 1,
     "child_c1.1b": 3,
-    "team_v10.1": 1,
+    "team_10.1": 1,
     "normal_10.2": 838,
     "short_10.2": 4,
     "blackout_10.2": 10,
-    "team_v10.2": 1,
+    "team_10.2": 1,
     "exploration_10.2": 2,
     "normal_10.3": 42,
     "normal_10.3.1": 142,
     "blackout_10.3.1": 1,
     "exploration_10.3.1": 1,
     "normal_10.3.2": 279,
-    "blackout_v10.3.2": 1,
-    "normal_10.4": 442,
+    "blackout_10.3.2": 1,
+    "normal_10.4": 441,
     "anti_10.4": 77,
     "team_10.4": 1,
     "short_10.4": 1,
@@ -279,8 +278,8 @@
     "normal_10.3.1": 142,
     "blackout_10.3.1": 1,
     "normal_10.3.2": 279,
-    "blackout_v10.3.2": 1,
-    "normal_10.4": 442,
+    "blackout_10.3.2": 1,
+    "normal_10.4": 441,
     "short_10.4": 1,
     "hell_hell": 5,
     "normal_10.5": 429,
@@ -293,7 +292,7 @@
     "normal_10.6": 534,
     "short_10.6": 5
   },
-  "raceCount": 13160,
+  "raceCount": 13159,
   "completedPlayerResultCount": 46700,
   "groups": [
     {
@@ -5339,6 +5338,264 @@
         },
         {
           "item": "Two Fairy Spells",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        }
+      ]
+    },
+    {
+      "type": "blackout",
+      "version": "10.3.2",
+      "raceCount": 1,
+      "boardCount": 1,
+      "items": [
+        {
+          "item": "10 Songs",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "2 Skulltulas in Lon Lon Ranch",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "3 Swords & 3 Tunics",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "7 Compasses",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "7 Magic Beans",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "9 Hearts (no duping)",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "All 4 Lost Woods area Skulltulas",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "All 4 Wasteland/ Colossus area Skulltulas",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "All 5 Skulltulas in Dodongo's Cavern",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "All 5 Skulltulas in Water Temple",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "All 8 Zora's Domain area Skulltulas",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Beat the Spirit Temple",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Blue Potion",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Clear 8 Silver Rupee Rooms",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Defeat 4 Different Iron Knuckles",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Defeat Meg (Purple Poe)",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Double Defense",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Farore's Wind",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Fill 20 Item Inventory Slots",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Forest Medallion",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Open the Final Door of Forest Trial",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Open the Final Door of Water Trial",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Quiver (40)",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Requiem of Spirit",
+          "appearances": 1,
+          "used": 0,
+          "wins": 0,
+          "top3Finishes": 0,
+          "totalTimeSeconds": 0,
+          "times": [],
+          "underTarget": 0
+        },
+        {
+          "item": "Silver Scale",
           "appearances": 1,
           "used": 0,
           "wins": 0,
@@ -22795,264 +23052,6 @@
         },
         {
           "item": "Two Fairy Spells",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        }
-      ]
-    },
-    {
-      "type": "blackout",
-      "version": "v10.3.2",
-      "raceCount": 1,
-      "boardCount": 1,
-      "items": [
-        {
-          "item": "10 Songs",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "2 Skulltulas in Lon Lon Ranch",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "3 Swords & 3 Tunics",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "7 Compasses",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "7 Magic Beans",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "9 Hearts (no duping)",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "All 4 Lost Woods area Skulltulas",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "All 4 Wasteland/ Colossus area Skulltulas",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "All 5 Skulltulas in Dodongo's Cavern",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "All 5 Skulltulas in Water Temple",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "All 8 Zora's Domain area Skulltulas",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Beat the Spirit Temple",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Blue Potion",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Clear 8 Silver Rupee Rooms",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Defeat 4 Different Iron Knuckles",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Defeat Meg (Purple Poe)",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Double Defense",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Farore's Wind",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Fill 20 Item Inventory Slots",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Forest Medallion",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Open the Final Door of Forest Trial",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Open the Final Door of Water Trial",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Quiver (40)",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Requiem of Spirit",
-          "appearances": 1,
-          "used": 0,
-          "wins": 0,
-          "top3Finishes": 0,
-          "totalTimeSeconds": 0,
-          "times": [],
-          "underTarget": 0
-        },
-        {
-          "item": "Silver Scale",
           "appearances": 1,
           "used": 0,
           "wins": 0,
@@ -84145,8 +84144,8 @@
     {
       "type": "normal",
       "version": "10.4",
-      "raceCount": 442,
-      "boardCount": 442,
+      "raceCount": 441,
+      "boardCount": 441,
       "items": [
         {
           "item": "1 Skulltula from each Adult Dungeon",
@@ -84432,7 +84431,7 @@
         },
         {
           "item": "3 Boots",
-          "appearances": 29,
+          "appearances": 28,
           "used": 13,
           "wins": 4,
           "top3Finishes": 13,
@@ -84684,7 +84683,7 @@
         },
         {
           "item": "3 Swords & 3 Boots",
-          "appearances": 41,
+          "appearances": 40,
           "used": 15,
           "wins": 7,
           "top3Finishes": 13,
@@ -85966,7 +85965,7 @@
         },
         {
           "item": "8 Different Unused Keys in Gerudo Training Grounds",
-          "appearances": 66,
+          "appearances": 65,
           "used": 19,
           "wins": 9,
           "top3Finishes": 19,
@@ -86257,7 +86256,7 @@
         },
         {
           "item": "All 3 Elemental Arrows",
-          "appearances": 244,
+          "appearances": 243,
           "used": 98,
           "wins": 36,
           "top3Finishes": 88,
@@ -86722,7 +86721,7 @@
         },
         {
           "item": "All 4 Skulltulas in Jabu-Jabu",
-          "appearances": 47,
+          "appearances": 46,
           "used": 36,
           "wins": 12,
           "top3Finishes": 28,
@@ -86860,7 +86859,7 @@
         },
         {
           "item": "All 5 Skulltulas in Fire Temple",
-          "appearances": 101,
+          "appearances": 100,
           "used": 56,
           "wins": 25,
           "top3Finishes": 46,
@@ -87082,7 +87081,7 @@
         },
         {
           "item": "All 5 Skulltulas in Water Temple",
-          "appearances": 151,
+          "appearances": 150,
           "used": 41,
           "wins": 15,
           "top3Finishes": 33,
@@ -87380,7 +87379,7 @@
         },
         {
           "item": "Beat the Spirit Temple",
-          "appearances": 73,
+          "appearances": 72,
           "used": 13,
           "wins": 7,
           "top3Finishes": 11,
@@ -87592,7 +87591,7 @@
         },
         {
           "item": "Bomb Bag (30)",
-          "appearances": 62,
+          "appearances": 61,
           "used": 22,
           "wins": 8,
           "top3Finishes": 19,
@@ -87968,7 +87967,7 @@
         },
         {
           "item": "Clear 10 Silver Rupee Rooms",
-          "appearances": 210,
+          "appearances": 209,
           "used": 88,
           "wins": 28,
           "top3Finishes": 73,
@@ -88603,7 +88602,7 @@
         },
         {
           "item": "Defeat Meg (Purple Poe)",
-          "appearances": 114,
+          "appearances": 113,
           "used": 48,
           "wins": 21,
           "top3Finishes": 38,
@@ -88822,7 +88821,7 @@
         },
         {
           "item": "Desert Colossus HP",
-          "appearances": 18,
+          "appearances": 17,
           "used": 6,
           "wins": 3,
           "top3Finishes": 6,
@@ -88964,7 +88963,7 @@
         },
         {
           "item": "Epona's Song",
-          "appearances": 50,
+          "appearances": 49,
           "used": 14,
           "wins": 5,
           "top3Finishes": 14,
@@ -89298,7 +89297,7 @@
         },
         {
           "item": "Fire Medallion",
-          "appearances": 35,
+          "appearances": 34,
           "used": 21,
           "wins": 7,
           "top3Finishes": 18,
@@ -89330,7 +89329,7 @@
         },
         {
           "item": "Fire Temple Boss Key",
-          "appearances": 61,
+          "appearances": 60,
           "used": 41,
           "wins": 16,
           "top3Finishes": 33,
@@ -89708,7 +89707,7 @@
         },
         {
           "item": "Goron Tunic",
-          "appearances": 73,
+          "appearances": 72,
           "used": 41,
           "wins": 13,
           "top3Finishes": 34,
@@ -89760,7 +89759,7 @@
         },
         {
           "item": "Green Gauntlets",
-          "appearances": 171,
+          "appearances": 170,
           "used": 58,
           "wins": 19,
           "top3Finishes": 49,
@@ -89903,7 +89902,7 @@
         },
         {
           "item": "Keaton Mask",
-          "appearances": 40,
+          "appearances": 39,
           "used": 11,
           "wins": 4,
           "top3Finishes": 8,
@@ -90330,7 +90329,7 @@
         },
         {
           "item": "Map & Compass in Shadow Temple",
-          "appearances": 24,
+          "appearances": 23,
           "used": 21,
           "wins": 5,
           "top3Finishes": 15,
@@ -90512,7 +90511,7 @@
         },
         {
           "item": "Minuet of Forest",
-          "appearances": 62,
+          "appearances": 61,
           "used": 31,
           "wins": 12,
           "top3Finishes": 23,
@@ -90691,7 +90690,7 @@
         },
         {
           "item": "Obtain 4 Different Heart Containers",
-          "appearances": 93,
+          "appearances": 92,
           "used": 55,
           "wins": 19,
           "top3Finishes": 47,
@@ -90998,7 +90997,7 @@
         },
         {
           "item": "Open 5 Gold Rupee Chests",
-          "appearances": 83,
+          "appearances": 82,
           "used": 54,
           "wins": 21,
           "top3Finishes": 46,
@@ -91098,7 +91097,7 @@
         },
         {
           "item": "Open All 6 Gold Rupee Chests",
-          "appearances": 273,
+          "appearances": 272,
           "used": 118,
           "wins": 39,
           "top3Finishes": 97,
@@ -91401,7 +91400,7 @@
         },
         {
           "item": "Plant 5 Magic Beans",
-          "appearances": 74,
+          "appearances": 73,
           "used": 29,
           "wins": 7,
           "top3Finishes": 23,
@@ -91783,7 +91782,7 @@
         },
         {
           "item": "Two Fairy Spells",
-          "appearances": 81,
+          "appearances": 80,
           "used": 59,
           "wins": 32,
           "top3Finishes": 53,

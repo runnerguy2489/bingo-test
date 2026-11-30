@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "all_bingo_activity.json.gz",
-  "raceCount": 13160,
-  "playerResultCount": 58249,
+  "raceCount": 13159,
+  "playerResultCount": 58247,
   "playerCount": 1268,
   "players": [
     {
@@ -2933,14 +2933,14 @@
     },
     {
       "player": "Eggmeister",
-      "bingosEntered": 712,
+      "bingosEntered": 711,
       "completions": 650,
-      "forfeits": 62,
+      "forfeits": 61,
       "wins": 338,
       "top3Finishes": 616,
       "totalTimeSeconds": 3118894,
-      "completionPercent": 91.29,
-      "winPercent": 47.47
+      "completionPercent": 91.42,
+      "winPercent": 47.54
     },
     {
       "player": "eizer",
@@ -12250,14 +12250,14 @@
     },
     {
       "player": "triforce3250",
-      "bingosEntered": 601,
+      "bingosEntered": 600,
       "completions": 600,
-      "forfeits": 1,
+      "forfeits": 0,
       "wins": 331,
       "top3Finishes": 542,
       "totalTimeSeconds": 2801884,
-      "completionPercent": 99.83,
-      "winPercent": 55.07
+      "completionPercent": 100.0,
+      "winPercent": 55.17
     },
     {
       "player": "Trisscorp",

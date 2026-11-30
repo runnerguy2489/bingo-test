@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13160,
-  "playerResultCount": 58249,
+  "raceCount": 13159,
+  "playerResultCount": 58247,
   "validTimedResultCount": 47943,
   "types": [
     "BQ",
@@ -72,10 +72,7 @@
     "c1.1b",
     "challenge",
     "h1",
-    "hell",
-    "v10.1",
-    "v10.2",
-    "v10.3.2"
+    "hell"
   ],
   "races": [
     {
@@ -345840,7 +345837,7 @@
     },
     {
       "raceId": "obedient-leever-0282",
-      "version": "v10.1",
+      "version": "10.1",
       "type": "team",
       "players": [
         {
@@ -370997,7 +370994,7 @@
     },
     {
       "raceId": "fortunate-ganon-8788",
-      "version": "v10.2",
+      "version": "10.2",
       "type": "team",
       "players": [
         {
@@ -383379,7 +383376,7 @@
     },
     {
       "raceId": "lurking-heartcontainer-6111",
-      "version": "v10.3.2",
+      "version": "10.3.2",
       "type": "blackout",
       "players": [
         {
@@ -388120,25 +388117,6 @@
           "rank": 2,
           "timeSeconds": 4663,
           "rowCol": "ROW 5"
-        }
-      ]
-    },
-    {
-      "raceId": "agreeable-ironboots-8362",
-      "version": "10.4",
-      "type": "normal",
-      "players": [
-        {
-          "username": "triforce3250",
-          "rank": null,
-          "timeSeconds": null,
-          "rowCol": "---"
-        },
-        {
-          "username": "Eggmeister",
-          "rank": null,
-          "timeSeconds": null,
-          "rowCol": "---"
         }
       ]
     },

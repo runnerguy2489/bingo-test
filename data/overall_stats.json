@@ -1,9 +1,9 @@
 {
   "source": "all_bingo_activity.json.gz",
-  "totalRaces": 13160,
-  "totalPlayerResults": 58249,
+  "totalRaces": 13159,
+  "totalPlayerResults": 58247,
   "uniquePlayers": 1246,
-  "averageEntrantsPerRace": 4.4262158054711245,
+  "averageEntrantsPerRace": 4.42640018238468,
   "mostEntrantsInRace": 73,
   "mostEntrantsRace": {
     "raceId": 203214,
@@ -13,10 +13,10 @@
     "raceUrl": "http://www.speedrunslive.com/races/result/203214"
   },
   "completions": 47943,
-  "forfeits": 10306,
-  "completionRate": 0.8230699239471923,
+  "forfeits": 10304,
+  "completionRate": 0.8230981853142652,
   "totalTimeSeconds": 271571015,
-  "normalRaceCount": 10496,
+  "normalRaceCount": 10495,
   "normalFinishCount": 39970,
   "averageNormalFinishSeconds": 5816.82334250688,
   "averageNormalFinishTime": "1:36:57",
@@ -28,7 +28,7 @@
   "raceTypes": [
     {
       "type": "normal",
-      "count": 10496
+      "count": 10495
     },
     {
       "type": "short",
@@ -118,11 +118,11 @@
     },
     {
       "version": "10.1",
-      "count": 855
+      "count": 856
     },
     {
       "version": "10.2",
-      "count": 854
+      "count": 855
     },
     {
       "version": "8.4",
@@ -138,7 +138,7 @@
     },
     {
       "version": "10.4",
-      "count": 521
+      "count": 520
     },
     {
       "version": "9.3",
@@ -170,7 +170,7 @@
     },
     {
       "version": "10.3.2",
-      "count": 279
+      "count": 280
     },
     {
       "version": "8.3",
@@ -290,18 +290,6 @@
     },
     {
       "version": "4.1",
-      "count": 1
-    },
-    {
-      "version": "v10.1",
-      "count": 1
-    },
-    {
-      "version": "v10.2",
-      "count": 1
-    },
-    {
-      "version": "v10.3.2",
       "count": 1
     }
   ]
