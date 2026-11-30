@@ -54,12 +54,22 @@ async function loadPlayerProfile() {
     }
 
 function canonicalPlayerName(name, aliases) {
-    let current = String(name ?? "");
+    let current = String(name ?? "").trim();
+    const aliasesByLowercase = new Map(
+        Object.entries(aliases).map(([alias, dominant]) => [
+            alias.trim().toLocaleLowerCase(),
+            String(dominant).trim()
+        ])
+    );
     const seen = new Set();
-    while (Object.prototype.hasOwnProperty.call(aliases, current) && !seen.has(current)) {
-        seen.add(current);
-        current = String(aliases[current]);
+
+    while (aliasesByLowercase.has(current.toLocaleLowerCase()) &&
+           !seen.has(current.toLocaleLowerCase())) {
+        const key = current.toLocaleLowerCase();
+        seen.add(key);
+        current = aliasesByLowercase.get(key);
     }
+
     return current;
 }
 
