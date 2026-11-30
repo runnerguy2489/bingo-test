@@ -53,6 +53,16 @@ async function loadPlayerProfile() {
             `${m}:${String(s).padStart(2, "0")}`;
     }
 
+function canonicalPlayerName(name, aliases) {
+    let current = String(name ?? "");
+    const seen = new Set();
+    while (Object.prototype.hasOwnProperty.call(aliases, current) && !seen.has(current)) {
+        seen.add(current);
+        current = String(aliases[current]);
+    }
+    return current;
+}
+
     let raceData = [];
     let playerNames = [];
     const profileParams = new URLSearchParams(window.location.search);
@@ -776,6 +786,14 @@ async function loadPlayerProfile() {
         if (!Array.isArray(data.races)) throw new Error('The JSON file does not contain a "races" array.');
 
         raceData = data.races.filter(race => race && typeof race.type === "string" && Array.isArray(race.players));
+        const aliasesResponse = await fetch("data/player_aliases.json");
+        if (!aliasesResponse.ok) throw new Error("Could not load player_aliases.json.");
+        const aliases = await aliasesResponse.json();
+        raceData.forEach(race => race.players.forEach(player => {
+            if (player && typeof player.username === "string") {
+                player.username = canonicalPlayerName(player.username, aliases);
+            }
+        }));
         const names = new Set();
         raceData.forEach(race => race.players.forEach(player => {
             if (player && typeof player.username === "string" && player.username.trim()) names.add(player.username);
@@ -793,7 +811,7 @@ async function loadPlayerProfile() {
         renderVersions();
         initializeTimeFilters();
         if (requestedPlayer) {
-            const matchedPlayer = playerNames.find(name => name.trim().toLowerCase() === requestedPlayer.trim().toLowerCase());
+            const matchedPlayer = playerNames.find(name => name.trim().toLowerCase() === canonicalPlayerName(requestedPlayer, aliases).trim().toLowerCase());
             if (matchedPlayer) { selectedPlayer = matchedPlayer; playerInput.value = matchedPlayer; }
         }
 
