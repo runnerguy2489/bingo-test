@@ -75,6 +75,16 @@ function compareVersionLabels(a, b) {
 }
 
 
+function canonicalPlayerName(name, aliases) {
+    let current = String(name ?? "");
+    const seen = new Set();
+    while (Object.prototype.hasOwnProperty.call(aliases, current) && !seen.has(current)) {
+        seen.add(current);
+        current = String(aliases[current]);
+    }
+    return current;
+}
+
 async function loadOverallStats() {
     const container = document.getElementById("overall-stats");
 
@@ -83,6 +93,22 @@ async function loadOverallStats() {
         if (!response.ok) throw new Error("Could not load overall statistics.");
 
         const data = await response.json();
+        const [aliasesResponse, headToHeadResponse] = await Promise.all([
+            fetch("data/player_aliases.json"),
+            fetch("data/head_to_head.json")
+        ]);
+        if (!aliasesResponse.ok || !headToHeadResponse.ok) {
+            throw new Error("Could not load player alias or race data.");
+        }
+        const aliases = await aliasesResponse.json();
+        const headToHeadData = await headToHeadResponse.json();
+        const canonicalPlayers = new Set();
+        (headToHeadData.races || []).forEach(race => (race.players || []).forEach(player => {
+            if (player && typeof player.username === "string" && player.username.trim()) {
+                canonicalPlayers.add(canonicalPlayerName(player.username, aliases).trim().toLowerCase());
+            }
+        }));
+        data.uniquePlayers = canonicalPlayers.size;
         const number = value => Number(value).toLocaleString();
         const percent = value => `${(value * 100).toFixed(2)}%`;
 
