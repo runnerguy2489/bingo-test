@@ -1,3 +1,13 @@
+function canonicalPlayerName(name, aliases) {
+    let current = String(name ?? "");
+    const seen = new Set();
+    while (Object.prototype.hasOwnProperty.call(aliases, current) && !seen.has(current)) {
+        seen.add(current);
+        current = String(aliases[current]);
+    }
+    return current;
+}
+
 async function loadHeadToHead() {
     const playerOneInput = document.getElementById("player-one");
     const playerTwoInput = document.getElementById("player-two");
@@ -239,7 +249,21 @@ async function loadHeadToHead() {
             throw new Error("The head-to-head JSON is missing its races or players array.");
         }
 
-        const players = [...data.players].sort((a, b) => a.localeCompare(b));
+        const aliasesResponse = await fetch("data/player_aliases.json");
+        if (!aliasesResponse.ok) throw new Error("Could not load player_aliases.json.");
+        const aliases = await aliasesResponse.json();
+        data.races.forEach(race => {
+            const canonicalResults = new Map();
+            (race.players || []).forEach(result => {
+                if (!result || typeof result.username !== "string") return;
+                const name = canonicalPlayerName(result.username, aliases);
+                if (!canonicalResults.has(name)) canonicalResults.set(name, { ...result, username: name });
+            });
+            race.players = [...canonicalResults.values()];
+        });
+        const players = [...new Set(data.races.flatMap(race =>
+            (race.players || []).map(player => player.username).filter(Boolean)
+        ))].sort((a, b) => a.localeCompare(b));
         let selectedPlayerOne = "";
         let selectedPlayerTwo = "";
 
