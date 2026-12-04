@@ -260,8 +260,10 @@ def generate_head_to_head(races):
 
 def generate_overall_item_stats(races):
 
+    # Store one compact group per bingo type, version, and race date.
+    # Item names are stored once in a global dictionary; each group's item
+    # statistics are numeric arrays that reference that dictionary by index.
     groups = defaultdict(dict)
-
     race_counts = defaultdict(int)
     board_counts = defaultdict(int)
 
@@ -275,9 +277,10 @@ def generate_overall_item_stats(races):
         if not bingo_type or version is None:
             continue
 
-        group_key = (bingo_type, str(version))
+        race_date = str(race.get("date") or "")[:10]
+        group_key = (bingo_type, str(version), race_date)
 
-        groups[group_key]  # Ensure dates with no usable board still appear in the time-filtered totals.
+        groups[group_key]
         race_counts[group_key] += 1
 
         goals = race.get("goals") or []
@@ -298,7 +301,6 @@ def generate_overall_item_stats(races):
             if item not in groups[group_key]:
 
                 groups[group_key][item] = {
-                    "item": item,
                     "appearances": 0,
                     "used": 0,
                     "wins": 0,
@@ -319,7 +321,6 @@ def generate_overall_item_stats(races):
 
             time_seconds = player["timeSeconds"]
             rank = get_rank(player)
-
             selected_items = get_selected_items(player, goals)
 
             for item in selected_items:
@@ -328,7 +329,6 @@ def generate_overall_item_stats(races):
                     continue
 
                 stats = groups[group_key][item]
-
                 stats["used"] += 1
 
                 if rank == 1:
@@ -346,60 +346,79 @@ def generate_overall_item_stats(races):
                 ):
                     stats["underTarget"] += 1
 
+    # The item dictionary is global, so each item name is written only once.
+    item_names = sorted(
+        {
+            item
+            for item_stats in groups.values()
+            for item in item_stats
+        },
+        key=str.casefold
+    )
+    item_indexes = {
+        item: index
+        for index, item in enumerate(item_names)
+    }
+
     output_groups = []
 
-    for (bingo_type, version), item_stats in sorted(
+    for (bingo_type, version, race_date), item_stats in sorted(
         groups.items(),
-        key=lambda x: (x[0][0], x[0][1])
+        key=lambda entry: (
+            entry[0][0],
+            entry[0][1],
+            entry[0][2]
+        )
     ):
 
-        items = []
+        item_rows = []
 
-        for item, stats in item_stats.items():
+        for item in sorted(item_stats, key=str.casefold):
 
-            items.append({
-                "item": item,
-                "appearances": stats["appearances"],
-                "used": stats["used"],
-                "wins": stats["wins"],
-                "top3Finishes": stats["top3Finishes"],
-                "totalTimeSeconds": stats["totalTimeSeconds"],
-                "times": sorted(stats["times"]),
-                "underTarget": stats["underTarget"]
-            })
+            stats = item_stats[item]
 
-        items.sort(key=lambda x: x["item"].lower())
+            # Row layout:
+            # [itemIndex, appearances, used, wins, top3Finishes,
+            #  totalTimeSeconds, underTarget, sortedTimes]
+            item_rows.append([
+                item_indexes[item],
+                stats["appearances"],
+                stats["used"],
+                stats["wins"],
+                stats["top3Finishes"],
+                stats["totalTimeSeconds"],
+                stats["underTarget"],
+                sorted(stats["times"])
+            ])
 
-        output_groups.append({
-            "type": bingo_type,
-            "version": version,
-            "raceCount": race_counts[(bingo_type, version)],
-            "boardCount": board_counts[(bingo_type, version)],
-            "items": items
-        })
+        # Group layout:
+        # [type, version, date, raceCount, boardCount, itemRows]
+        output_groups.append([
+            bingo_type,
+            version,
+            race_date,
+            race_counts[(bingo_type, version, race_date)],
+            board_counts[(bingo_type, version, race_date)],
+            item_rows
+        ])
 
     output = {
+        "schemaVersion": 2,
         "underTargetSeconds": UNDER_TARGET_SECONDS,
         "raceTypes": sorted({
-            group["type"] for group in output_groups
+            group[0] for group in output_groups
         }),
         "versions": sorted({
-            group["version"] for group in output_groups
+            str(group[1]) for group in output_groups
         }),
-        "raceCounts": {
-            f"{bingo_type}_{version}": count
-            for (bingo_type, version), count in race_counts.items()
-        },
-        "boardCounts": {
-            f"{bingo_type}_{version}": count
-            for (bingo_type, version), count in board_counts.items()
-        },
+        "itemNames": item_names,
         "raceCount": len(races),
         "completedPlayerResultCount": completed_player_result_count,
         "groups": output_groups
     }
 
-    write_json("overall_item_stats.json", output)
+    # Compact JSON is essential here: the file contains many date/item rows.
+    write_json("overall_item_stats.json", output, compact=True)
 
     return output
 
