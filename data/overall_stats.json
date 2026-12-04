@@ -157,8 +157,8 @@
       "count": 438
     },
     {
-      "version": "10.0",
-      "count": 353
+      "version": "10",
+      "count": 372
     },
     {
       "version": "8.5",
@@ -255,10 +255,6 @@
     {
       "version": "beta0.9.6.0-j",
       "count": 20
-    },
-    {
-      "version": "10",
-      "count": 19
     },
     {
       "version": "1.1",

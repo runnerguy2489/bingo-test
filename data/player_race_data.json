@@ -29,7 +29,6 @@
     "1",
     "1.1",
     "10",
-    "10.0",
     "10.1",
     "10.2",
     "10.3",
@@ -313467,7 +313466,7 @@
     },
     {
       "raceId": "frantic-heartcontainer-2442",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313486,7 +313485,7 @@
     },
     {
       "raceId": "superb-lizalfos-1338",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313625,7 +313624,7 @@
     },
     {
       "raceId": "critical-zelda-4999",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313674,7 +313673,7 @@
     },
     {
       "raceId": "secret-ruto-1758",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313771,7 +313770,7 @@
     },
     {
       "raceId": "funky-quiver-0122",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313808,7 +313807,7 @@
     },
     {
       "raceId": "clumsy-fishingpond-7967",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313833,7 +313832,7 @@
     },
     {
       "raceId": "chaotic-sapphire-4593",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313852,7 +313851,7 @@
     },
     {
       "raceId": "dynamic-tunic-8931",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313871,7 +313870,7 @@
     },
     {
       "raceId": "secret-smallkey-4380",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313908,7 +313907,7 @@
     },
     {
       "raceId": "hungry-farore-4916",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313939,7 +313938,7 @@
     },
     {
       "raceId": "overpowered-dampe-7225",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313958,7 +313957,7 @@
     },
     {
       "raceId": "dynamax-dungeonmap-3352",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -313983,7 +313982,7 @@
     },
     {
       "raceId": "secret-leever-4956",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314002,7 +314001,7 @@
     },
     {
       "raceId": "graceful-skulltula-7761",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314021,7 +314020,7 @@
     },
     {
       "raceId": "snug-fish-9159",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314046,7 +314045,7 @@
     },
     {
       "raceId": "mysterious-dampe-5521",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314065,7 +314064,7 @@
     },
     {
       "raceId": "brainy-fairy-1215",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314090,7 +314089,7 @@
     },
     {
       "raceId": "gnarly-shadow-7130",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314109,7 +314108,7 @@
     },
     {
       "raceId": "chaotic-temple-4289",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314134,7 +314133,7 @@
     },
     {
       "raceId": "speedy-wallet-6331",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314153,7 +314152,7 @@
     },
     {
       "raceId": "bonus-bongobongo-6743",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314172,7 +314171,7 @@
     },
     {
       "raceId": "mecha-armos-3472",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314191,7 +314190,7 @@
     },
     {
       "raceId": "dynamic-bulletbag-5314",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314210,7 +314209,7 @@
     },
     {
       "raceId": "lazy-cow-8260",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314229,7 +314228,7 @@
     },
     {
       "raceId": "calm-chest-2898",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314278,7 +314277,7 @@
     },
     {
       "raceId": "adequate-longshot-3733",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314303,7 +314302,7 @@
     },
     {
       "raceId": "brainy-guay-9901",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314334,7 +314333,7 @@
     },
     {
       "raceId": "legendary-spirit-4192",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314359,7 +314358,7 @@
     },
     {
       "raceId": "witty-nocturne-5332",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314378,7 +314377,7 @@
     },
     {
       "raceId": "clumsy-koume-7417",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314397,7 +314396,7 @@
     },
     {
       "raceId": "perfect-anubis-4156",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314416,7 +314415,7 @@
     },
     {
       "raceId": "graceful-compass-7727",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314435,7 +314434,7 @@
     },
     {
       "raceId": "hyper-goron-0940",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314485,7 +314484,7 @@
     },
     {
       "raceId": "tactical-nabooru-4702",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314504,7 +314503,7 @@
     },
     {
       "raceId": "salty-octorok-5065",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314523,7 +314522,7 @@
     },
     {
       "raceId": "clumsy-ganondorf-3762",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314542,7 +314541,7 @@
     },
     {
       "raceId": "saucy-zora-5448",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314591,7 +314590,7 @@
     },
     {
       "raceId": "critical-smallkey-2398",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314610,7 +314609,7 @@
     },
     {
       "raceId": "scruffy-barinade-0218",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314629,7 +314628,7 @@
     },
     {
       "raceId": "good-kokiri-8245",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314648,7 +314647,7 @@
     },
     {
       "raceId": "legendary-lullaby-7764",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314667,7 +314666,7 @@
     },
     {
       "raceId": "swag-redead-3815",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314710,7 +314709,7 @@
     },
     {
       "raceId": "fancy-dekutree-7025",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314729,7 +314728,7 @@
     },
     {
       "raceId": "curious-colossus-9627",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314748,7 +314747,7 @@
     },
     {
       "raceId": "calm-minuet-6534",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314779,7 +314778,7 @@
     },
     {
       "raceId": "superb-anubis-6959",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314816,7 +314815,7 @@
     },
     {
       "raceId": "comic-hookshot-3706",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314847,7 +314846,7 @@
     },
     {
       "raceId": "clumsy-beamos-5755",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314866,7 +314865,7 @@
     },
     {
       "raceId": "disco-nabooru-0288",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314885,7 +314884,7 @@
     },
     {
       "raceId": "prudent-heartcontainer-3610",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314910,7 +314909,7 @@
     },
     {
       "raceId": "gnarly-gibdo-6276",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314929,7 +314928,7 @@
     },
     {
       "raceId": "dynamic-cow-2263",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -314984,7 +314983,7 @@
     },
     {
       "raceId": "dapper-mido-2118",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315033,7 +315032,7 @@
     },
     {
       "raceId": "overpowered-shabom-6119",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315064,7 +315063,7 @@
     },
     {
       "raceId": "lucky-longshot-1478",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315083,7 +315082,7 @@
     },
     {
       "raceId": "good-ganondorf-5564",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315102,7 +315101,7 @@
     },
     {
       "raceId": "sublime-cow-6857",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315121,7 +315120,7 @@
     },
     {
       "raceId": "clumsy-heartpiece-9095",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315140,7 +315139,7 @@
     },
     {
       "raceId": "lazy-dampe-3096",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315237,7 +315236,7 @@
     },
     {
       "raceId": "dynamax-bongobongo-6833",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315268,7 +315267,7 @@
     },
     {
       "raceId": "elegant-shabom-3840",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315371,7 +315370,7 @@
     },
     {
       "raceId": "clever-eyeballfrog-9981",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315390,7 +315389,7 @@
     },
     {
       "raceId": "obedient-scale-1669",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315409,7 +315408,7 @@
     },
     {
       "raceId": "tasty-fish-6467",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315428,7 +315427,7 @@
     },
     {
       "raceId": "scruffy-goron-1032",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315453,7 +315452,7 @@
     },
     {
       "raceId": "puzzled-bongobongo-8291",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315508,7 +315507,7 @@
     },
     {
       "raceId": "gorgeous-barinade-4249",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315545,7 +315544,7 @@
     },
     {
       "raceId": "lazy-gossipstone-5575",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315582,7 +315581,7 @@
     },
     {
       "raceId": "odd-jabu-6120",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315601,7 +315600,7 @@
     },
     {
       "raceId": "dizzy-heartcontainer-6910",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315668,7 +315667,7 @@
     },
     {
       "raceId": "prudent-dungeon-1769",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315687,7 +315686,7 @@
     },
     {
       "raceId": "casual-bean-2481",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315706,7 +315705,7 @@
     },
     {
       "raceId": "artful-likelike-7616",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315725,7 +315724,7 @@
     },
     {
       "raceId": "comic-poe-4966",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315750,7 +315749,7 @@
     },
     {
       "raceId": "pogtastic-nabooru-1822",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315769,7 +315768,7 @@
     },
     {
       "raceId": "scruffy-gerudo-2101",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315794,7 +315793,7 @@
     },
     {
       "raceId": "wonderful-epona-4201",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315831,7 +315830,7 @@
     },
     {
       "raceId": "saucy-sapphire-7433",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315850,7 +315849,7 @@
     },
     {
       "raceId": "sunken-epona-9407",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315869,7 +315868,7 @@
     },
     {
       "raceId": "critical-jabu-3481",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315942,7 +315941,7 @@
     },
     {
       "raceId": "superb-knuckle-0634",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315961,7 +315960,7 @@
     },
     {
       "raceId": "perfect-forest-7153",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315980,7 +315979,7 @@
     },
     {
       "raceId": "vanilla-spirit-9701",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -315999,7 +315998,7 @@
     },
     {
       "raceId": "frantic-redead-1636",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316024,7 +316023,7 @@
     },
     {
       "raceId": "magnificent-ironboots-8732",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316043,7 +316042,7 @@
     },
     {
       "raceId": "sleepy-chest-1990",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316068,7 +316067,7 @@
     },
     {
       "raceId": "amused-kotake-6746",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316087,7 +316086,7 @@
     },
     {
       "raceId": "casual-smallkey-0876",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316106,7 +316105,7 @@
     },
     {
       "raceId": "priceless-gauntlet-3385",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316125,7 +316124,7 @@
     },
     {
       "raceId": "scruffy-dungeonmap-9228",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316144,7 +316143,7 @@
     },
     {
       "raceId": "dazzling-octorok-8183",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316175,7 +316174,7 @@
     },
     {
       "raceId": "gentle-ganondorf-2531",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316194,7 +316193,7 @@
     },
     {
       "raceId": "gentle-zelda-9379",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316213,7 +316212,7 @@
     },
     {
       "raceId": "vanilla-deadhand-5733",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316232,7 +316231,7 @@
     },
     {
       "raceId": "speedy-forest-7719",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316263,7 +316262,7 @@
     },
     {
       "raceId": "witty-nayru-9919",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316288,7 +316287,7 @@
     },
     {
       "raceId": "salty-windmill-8128",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316307,7 +316306,7 @@
     },
     {
       "raceId": "magic-sheik-9876",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316326,7 +316325,7 @@
     },
     {
       "raceId": "kind-goron-1289",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316387,7 +316386,7 @@
     },
     {
       "raceId": "reliable-eyeballfrog-7705",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316406,7 +316405,7 @@
     },
     {
       "raceId": "fancy-bosskey-5661",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316425,7 +316424,7 @@
     },
     {
       "raceId": "crazy-talon-5915",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316444,7 +316443,7 @@
     },
     {
       "raceId": "crafty-dungeonmap-7603",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316463,7 +316462,7 @@
     },
     {
       "raceId": "clumsy-windmill-9426",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316482,7 +316481,7 @@
     },
     {
       "raceId": "kind-bean-1481",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316501,7 +316500,7 @@
     },
     {
       "raceId": "powerful-spookymask-1671",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316580,7 +316579,7 @@
     },
     {
       "raceId": "obedient-zelda-8337",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316599,7 +316598,7 @@
     },
     {
       "raceId": "artful-heartcontainer-3581",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316643,7 +316642,7 @@
     },
     {
       "raceId": "speedy-saria-2231",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316662,7 +316661,7 @@
     },
     {
       "raceId": "travelling-hylian-9529",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316681,7 +316680,7 @@
     },
     {
       "raceId": "cunning-scale-8455",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316700,7 +316699,7 @@
     },
     {
       "raceId": "prudent-forest-3636",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316719,7 +316718,7 @@
     },
     {
       "raceId": "dynamic-hammer-7278",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316834,7 +316833,7 @@
     },
     {
       "raceId": "wonderful-tunic-8438",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316853,7 +316852,7 @@
     },
     {
       "raceId": "reliable-bombchu-5630",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316872,7 +316871,7 @@
     },
     {
       "raceId": "powerful-hylian-4451",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -316951,7 +316950,7 @@
     },
     {
       "raceId": "clean-deadhand-7970",
-      "version": "10.0",
+      "version": "10",
       "type": "short",
       "players": [
         {
@@ -316976,7 +316975,7 @@
     },
     {
       "raceId": "amazing-shabom-4970",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317013,7 +317012,7 @@
     },
     {
       "raceId": "overpowered-fairy-0836",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317038,7 +317037,7 @@
     },
     {
       "raceId": "mega-saria-1419",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317088,7 +317087,7 @@
     },
     {
       "raceId": "kind-quiver-2695",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317107,7 +317106,7 @@
     },
     {
       "raceId": "dapper-lullaby-3546",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317132,7 +317131,7 @@
     },
     {
       "raceId": "cute-serenade-7280",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317151,7 +317150,7 @@
     },
     {
       "raceId": "agreeable-koume-1756",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317170,7 +317169,7 @@
     },
     {
       "raceId": "scrawny-fishingpond-8011",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317207,7 +317206,7 @@
     },
     {
       "raceId": "puzzled-koume-6230",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317238,7 +317237,7 @@
     },
     {
       "raceId": "clean-shadow-2174",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317281,7 +317280,7 @@
     },
     {
       "raceId": "pogtastic-bombbag-4455",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317300,7 +317299,7 @@
     },
     {
       "raceId": "innocent-bongobongo-6700",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317319,7 +317318,7 @@
     },
     {
       "raceId": "agreeable-claimcheck-7603",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317338,7 +317337,7 @@
     },
     {
       "raceId": "casual-bow-9327",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317376,7 +317375,7 @@
     },
     {
       "raceId": "gentle-chest-5504",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317407,7 +317406,7 @@
     },
     {
       "raceId": "invincible-lizalfos-9713",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317426,7 +317425,7 @@
     },
     {
       "raceId": "shiny-navi-4213",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317445,7 +317444,7 @@
     },
     {
       "raceId": "prudent-temple-0748",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317470,7 +317469,7 @@
     },
     {
       "raceId": "proud-dinolfos-5707",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317489,7 +317488,7 @@
     },
     {
       "raceId": "graceful-water-7558",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317514,7 +317513,7 @@
     },
     {
       "raceId": "dapper-quiver-0650",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317533,7 +317532,7 @@
     },
     {
       "raceId": "dapper-boomerang-3698",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317552,7 +317551,7 @@
     },
     {
       "raceId": "invincible-poe-7408",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317571,7 +317570,7 @@
     },
     {
       "raceId": "hungry-jabu-1742",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317602,7 +317601,7 @@
     },
     {
       "raceId": "vanilla-mushroom-7823",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317640,7 +317639,7 @@
     },
     {
       "raceId": "famous-likelike-9749",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317665,7 +317664,7 @@
     },
     {
       "raceId": "lurking-bosskey-2408",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317696,7 +317695,7 @@
     },
     {
       "raceId": "cute-keese-3901",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317715,7 +317714,7 @@
     },
     {
       "raceId": "overpowered-mido-6116",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317753,7 +317752,7 @@
     },
     {
       "raceId": "tasty-spirit-3838",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317778,7 +317777,7 @@
     },
     {
       "raceId": "hyper-leever-8375",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317797,7 +317796,7 @@
     },
     {
       "raceId": "lawful-fishingpond-3902",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317816,7 +317815,7 @@
     },
     {
       "raceId": "fortunate-talon-3029",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317841,7 +317840,7 @@
     },
     {
       "raceId": "disco-koume-5728",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317860,7 +317859,7 @@
     },
     {
       "raceId": "wild-octorok-1657",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317879,7 +317878,7 @@
     },
     {
       "raceId": "salty-volvagia-2337",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317898,7 +317897,7 @@
     },
     {
       "raceId": "disco-skulltula-3329",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317929,7 +317928,7 @@
     },
     {
       "raceId": "splendid-zora-8373",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317948,7 +317947,7 @@
     },
     {
       "raceId": "powerful-farore-8817",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -317991,7 +317990,7 @@
     },
     {
       "raceId": "casual-bracelet-8391",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318022,7 +318021,7 @@
     },
     {
       "raceId": "amazing-leever-5338",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318047,7 +318046,7 @@
     },
     {
       "raceId": "casual-sheik-8128",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318066,7 +318065,7 @@
     },
     {
       "raceId": "disco-dekubaba-2170",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318091,7 +318090,7 @@
     },
     {
       "raceId": "clumsy-bugs-1398",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318129,7 +318128,7 @@
     },
     {
       "raceId": "clumsy-epona-1314",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318148,7 +318147,7 @@
     },
     {
       "raceId": "speedy-eyeballfrog-2431",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318233,7 +318232,7 @@
     },
     {
       "raceId": "charming-zelda-4288",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318288,7 +318287,7 @@
     },
     {
       "raceId": "intrepid-biggoron-8566",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318397,7 +318396,7 @@
     },
     {
       "raceId": "gentle-colossus-5109",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318428,7 +318427,7 @@
     },
     {
       "raceId": "charming-koume-1985",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318447,7 +318446,7 @@
     },
     {
       "raceId": "adequate-din-6284",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318466,7 +318465,7 @@
     },
     {
       "raceId": "curious-gauntlet-0478",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318485,7 +318484,7 @@
     },
     {
       "raceId": "elegant-malon-1793",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318504,7 +318503,7 @@
     },
     {
       "raceId": "banzai-colossus-2020",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318523,7 +318522,7 @@
     },
     {
       "raceId": "trusty-shabom-6217",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318542,7 +318541,7 @@
     },
     {
       "raceId": "dizzy-fish-4265",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318561,7 +318560,7 @@
     },
     {
       "raceId": "intrepid-bugs-1072",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318580,7 +318579,7 @@
     },
     {
       "raceId": "outrageous-cojiro-1094",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318599,7 +318598,7 @@
     },
     {
       "raceId": "gnarly-shadow-1032",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318618,7 +318617,7 @@
     },
     {
       "raceId": "comic-bean-1639",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318637,7 +318636,7 @@
     },
     {
       "raceId": "vanilla-bosskey-4238",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318692,7 +318691,7 @@
     },
     {
       "raceId": "fortunate-malon-7183",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318735,7 +318734,7 @@
     },
     {
       "raceId": "mysterious-moblin-4221",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318778,7 +318777,7 @@
     },
     {
       "raceId": "graceful-saria-9231",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318797,7 +318796,7 @@
     },
     {
       "raceId": "zany-scrub-7035",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318816,7 +318815,7 @@
     },
     {
       "raceId": "kind-navi-2030",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318853,7 +318852,7 @@
     },
     {
       "raceId": "scrawny-shadow-4714",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318890,7 +318889,7 @@
     },
     {
       "raceId": "dazzling-gauntlet-4426",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318933,7 +318932,7 @@
     },
     {
       "raceId": "grumpy-colossus-9391",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318952,7 +318951,7 @@
     },
     {
       "raceId": "trusty-bow-5731",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -318971,7 +318970,7 @@
     },
     {
       "raceId": "brainy-eyeballfrog-7886",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319002,7 +319001,7 @@
     },
     {
       "raceId": "tactical-fire-7545",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319033,7 +319032,7 @@
     },
     {
       "raceId": "comic-bombbag-3902",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319052,7 +319051,7 @@
     },
     {
       "raceId": "hyper-scale-4600",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319071,7 +319070,7 @@
     },
     {
       "raceId": "mecha-longshot-0571",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319090,7 +319089,7 @@
     },
     {
       "raceId": "pogtastic-bosskey-8859",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319133,7 +319132,7 @@
     },
     {
       "raceId": "funky-gibdo-5693",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319152,7 +319151,7 @@
     },
     {
       "raceId": "mega-kakariko-2610",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319171,7 +319170,7 @@
     },
     {
       "raceId": "proud-saria-1718",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319220,7 +319219,7 @@
     },
     {
       "raceId": "fancy-ironboots-3031",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319263,7 +319262,7 @@
     },
     {
       "raceId": "amused-wallet-0514",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319282,7 +319281,7 @@
     },
     {
       "raceId": "scrawny-bugs-8663",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319301,7 +319300,7 @@
     },
     {
       "raceId": "lucky-bombbag-7467",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319344,7 +319343,7 @@
     },
     {
       "raceId": "zany-hammer-3764",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319417,7 +319416,7 @@
     },
     {
       "raceId": "kind-ruto-3696",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319436,7 +319435,7 @@
     },
     {
       "raceId": "witty-spirit-2234",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319485,7 +319484,7 @@
     },
     {
       "raceId": "foolish-emerald-1674",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319510,7 +319509,7 @@
     },
     {
       "raceId": "amazing-zelda-5488",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319529,7 +319528,7 @@
     },
     {
       "raceId": "classic-keese-1084",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319548,7 +319547,7 @@
     },
     {
       "raceId": "mecha-zelda-0259",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319567,7 +319566,7 @@
     },
     {
       "raceId": "grumpy-hylian-1188",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319586,7 +319585,7 @@
     },
     {
       "raceId": "graceful-wasteland-4049",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319605,7 +319604,7 @@
     },
     {
       "raceId": "agreeable-minuet-6773",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319624,7 +319623,7 @@
     },
     {
       "raceId": "sunken-malon-3293",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319643,7 +319642,7 @@
     },
     {
       "raceId": "mysterious-arrow-4483",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319668,7 +319667,7 @@
     },
     {
       "raceId": "classic-twinrova-7788",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319687,7 +319686,7 @@
     },
     {
       "raceId": "mini-goron-5380",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319712,7 +319711,7 @@
     },
     {
       "raceId": "magic-epona-8740",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319731,7 +319730,7 @@
     },
     {
       "raceId": "dynamax-dekutree-8986",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319750,7 +319749,7 @@
     },
     {
       "raceId": "lucky-sapphire-4013",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319769,7 +319768,7 @@
     },
     {
       "raceId": "amused-serenade-0613",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319788,7 +319787,7 @@
     },
     {
       "raceId": "gentle-dekubaba-9787",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319807,7 +319806,7 @@
     },
     {
       "raceId": "agreeable-fire-2613",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319826,7 +319825,7 @@
     },
     {
       "raceId": "shiny-longshot-3114",
-      "version": "10.0",
+      "version": "10",
       "type": "team",
       "players": [
         {
@@ -319851,7 +319850,7 @@
     },
     {
       "raceId": "gorgeous-mido-7790",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319870,7 +319869,7 @@
     },
     {
       "raceId": "unlimited-windmill-7629",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319889,7 +319888,7 @@
     },
     {
       "raceId": "scrawny-nabooru-7857",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319908,7 +319907,7 @@
     },
     {
       "raceId": "fancy-ruto-8658",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -319927,7 +319926,7 @@
     },
     {
       "raceId": "invincible-windmill-2955",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320030,7 +320029,7 @@
     },
     {
       "raceId": "fortunate-biri-9373",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320079,7 +320078,7 @@
     },
     {
       "raceId": "wonderful-jabu-5495",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320158,7 +320157,7 @@
     },
     {
       "raceId": "perfect-kokiri-9835",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320177,7 +320176,7 @@
     },
     {
       "raceId": "quick-morpha-5792",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320196,7 +320195,7 @@
     },
     {
       "raceId": "comic-nayru-2216",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320215,7 +320214,7 @@
     },
     {
       "raceId": "famous-redead-0515",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320240,7 +320239,7 @@
     },
     {
       "raceId": "grumpy-goron-5578",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320259,7 +320258,7 @@
     },
     {
       "raceId": "shiny-dinolfos-7544",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320296,7 +320295,7 @@
     },
     {
       "raceId": "scrawny-farore-4538",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320315,7 +320314,7 @@
     },
     {
       "raceId": "clean-nayru-3288",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320388,7 +320387,7 @@
     },
     {
       "raceId": "speedy-fairy-2421",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320419,7 +320418,7 @@
     },
     {
       "raceId": "shiny-kakariko-3315",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320456,7 +320455,7 @@
     },
     {
       "raceId": "chaotic-freezard-0093",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320475,7 +320474,7 @@
     },
     {
       "raceId": "critical-fire-5742",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320500,7 +320499,7 @@
     },
     {
       "raceId": "sublime-chest-7493",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320531,7 +320530,7 @@
     },
     {
       "raceId": "dynamic-gauntlet-5359",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320592,7 +320591,7 @@
     },
     {
       "raceId": "sunken-beamos-7353",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320611,7 +320610,7 @@
     },
     {
       "raceId": "saucy-scale-9705",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320636,7 +320635,7 @@
     },
     {
       "raceId": "mega-skullkid-8611",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320655,7 +320654,7 @@
     },
     {
       "raceId": "critical-deadhand-3201",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320718,7 +320717,7 @@
     },
     {
       "raceId": "fortunate-ocarina-2468",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320773,7 +320772,7 @@
     },
     {
       "raceId": "odd-emerald-3515",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320792,7 +320791,7 @@
     },
     {
       "raceId": "dynamax-colossus-2116",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320811,7 +320810,7 @@
     },
     {
       "raceId": "zany-chest-5429",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320830,7 +320829,7 @@
     },
     {
       "raceId": "lucky-ruby-0424",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320873,7 +320872,7 @@
     },
     {
       "raceId": "snug-ocarina-3970",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320892,7 +320891,7 @@
     },
     {
       "raceId": "invincible-bolero-2773",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320911,7 +320910,7 @@
     },
     {
       "raceId": "tasty-talon-0419",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320966,7 +320965,7 @@
     },
     {
       "raceId": "salty-ingo-6051",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -320991,7 +320990,7 @@
     },
     {
       "raceId": "dynamic-bombbag-1650",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321010,7 +321009,7 @@
     },
     {
       "raceId": "unlimited-peahat-6697",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321041,7 +321040,7 @@
     },
     {
       "raceId": "snug-kokiri-2004",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321090,7 +321089,7 @@
     },
     {
       "raceId": "mecha-arrow-4412",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321145,7 +321144,7 @@
     },
     {
       "raceId": "epic-nayru-0965",
-      "version": "10.0",
+      "version": "10",
       "type": "team",
       "players": [
         {
@@ -321170,7 +321169,7 @@
     },
     {
       "raceId": "vanilla-requiem-1280",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321189,7 +321188,7 @@
     },
     {
       "raceId": "unlimited-quiver-6461",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321208,7 +321207,7 @@
     },
     {
       "raceId": "vanilla-sheik-5566",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321335,7 +321334,7 @@
     },
     {
       "raceId": "jolly-rupee-2949",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321426,7 +321425,7 @@
     },
     {
       "raceId": "crazy-longshot-3876",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321451,7 +321450,7 @@
     },
     {
       "raceId": "mysterious-nabooru-5717",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321470,7 +321469,7 @@
     },
     {
       "raceId": "swag-barinade-9572",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321489,7 +321488,7 @@
     },
     {
       "raceId": "neutral-dampe-6440",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321508,7 +321507,7 @@
     },
     {
       "raceId": "funky-bulletbag-2657",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321533,7 +321532,7 @@
     },
     {
       "raceId": "unlimited-deadhand-2716",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321558,7 +321557,7 @@
     },
     {
       "raceId": "virtual-shield-8418",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321589,7 +321588,7 @@
     },
     {
       "raceId": "magnificent-dekutree-4046",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321614,7 +321613,7 @@
     },
     {
       "raceId": "lucky-octorok-7758",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321645,7 +321644,7 @@
     },
     {
       "raceId": "artful-anubis-5716",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321664,7 +321663,7 @@
     },
     {
       "raceId": "invincible-fairy-9787",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321683,7 +321682,7 @@
     },
     {
       "raceId": "neutral-forest-6642",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321702,7 +321701,7 @@
     },
     {
       "raceId": "graceful-quiver-7268",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321752,7 +321751,7 @@
     },
     {
       "raceId": "disco-eyeballfrog-2623",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321771,7 +321770,7 @@
     },
     {
       "raceId": "clumsy-smallkey-0278",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321796,7 +321795,7 @@
     },
     {
       "raceId": "cunning-icecavern-8887",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321821,7 +321820,7 @@
     },
     {
       "raceId": "lucky-pocketegg-8375",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -321942,7 +321941,7 @@
     },
     {
       "raceId": "kind-stalfos-6761",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322009,7 +322008,7 @@
     },
     {
       "raceId": "odd-lullaby-1101",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322034,7 +322033,7 @@
     },
     {
       "raceId": "mini-lullaby-8060",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322059,7 +322058,7 @@
     },
     {
       "raceId": "fancy-water-7058",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322078,7 +322077,7 @@
     },
     {
       "raceId": "clever-minuet-3687",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322109,7 +322108,7 @@
     },
     {
       "raceId": "prudent-spookymask-5379",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322146,7 +322145,7 @@
     },
     {
       "raceId": "wonderful-bulletbag-3115",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322220,7 +322219,7 @@
     },
     {
       "raceId": "brainy-goron-7853",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322276,7 +322275,7 @@
     },
     {
       "raceId": "lawful-nayru-4287",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322320,7 +322319,7 @@
     },
     {
       "raceId": "salty-farore-9290",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322345,7 +322344,7 @@
     },
     {
       "raceId": "sleepy-fairy-1273",
-      "version": "10.0",
+      "version": "10",
       "type": "blackout",
       "players": [
         {
@@ -322382,7 +322381,7 @@
     },
     {
       "raceId": "tactical-skullmask-8290",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322445,7 +322444,7 @@
     },
     {
       "raceId": "lurking-longshot-7887",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322521,7 +322520,7 @@
     },
     {
       "raceId": "lazy-gibdo-5546",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322540,7 +322539,7 @@
     },
     {
       "raceId": "outrageous-lullaby-5907",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322559,7 +322558,7 @@
     },
     {
       "raceId": "snug-din-9455",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322614,7 +322613,7 @@
     },
     {
       "raceId": "saucy-heartpiece-6112",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322681,7 +322680,7 @@
     },
     {
       "raceId": "crazy-claimcheck-6991",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322700,7 +322699,7 @@
     },
     {
       "raceId": "disco-bugs-5510",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322719,7 +322718,7 @@
     },
     {
       "raceId": "comic-colossus-3847",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322744,7 +322743,7 @@
     },
     {
       "raceId": "trusty-serenade-3144",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322769,7 +322768,7 @@
     },
     {
       "raceId": "casual-heartpiece-5722",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322812,7 +322811,7 @@
     },
     {
       "raceId": "mega-pocketegg-5423",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322831,7 +322830,7 @@
     },
     {
       "raceId": "good-biggoron-0660",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322850,7 +322849,7 @@
     },
     {
       "raceId": "puzzled-malon-2865",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322875,7 +322874,7 @@
     },
     {
       "raceId": "sublime-cucco-8711",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322906,7 +322905,7 @@
     },
     {
       "raceId": "frantic-dungeon-9944",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322925,7 +322924,7 @@
     },
     {
       "raceId": "obedient-freezard-9702",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322944,7 +322943,7 @@
     },
     {
       "raceId": "proud-emerald-3308",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322963,7 +322962,7 @@
     },
     {
       "raceId": "overpowered-rupee-5427",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -322982,7 +322981,7 @@
     },
     {
       "raceId": "jolly-bottle-0349",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323067,7 +323066,7 @@
     },
     {
       "raceId": "innocent-gerudo-2038",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323092,7 +323091,7 @@
     },
     {
       "raceId": "tactical-bombbag-3123",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323177,7 +323176,7 @@
     },
     {
       "raceId": "mega-knuckle-7234",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323196,7 +323195,7 @@
     },
     {
       "raceId": "disco-shabom-4148",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323215,7 +323214,7 @@
     },
     {
       "raceId": "superb-cow-2977",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323234,7 +323233,7 @@
     },
     {
       "raceId": "witty-jabu-9426",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323283,7 +323282,7 @@
     },
     {
       "raceId": "invincible-gerudo-0918",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323326,7 +323325,7 @@
     },
     {
       "raceId": "saucy-ruto-9865",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323381,7 +323380,7 @@
     },
     {
       "raceId": "kind-ironboots-6042",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323400,7 +323399,7 @@
     },
     {
       "raceId": "elegant-bow-0902",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323438,7 +323437,7 @@
     },
     {
       "raceId": "vanilla-anubis-0575",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323463,7 +323462,7 @@
     },
     {
       "raceId": "obedient-sword-6083",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323524,7 +323523,7 @@
     },
     {
       "raceId": "crafty-claimcheck-1160",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323591,7 +323590,7 @@
     },
     {
       "raceId": "swag-darunia-7186",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323610,7 +323609,7 @@
     },
     {
       "raceId": "scruffy-octorok-3123",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323629,7 +323628,7 @@
     },
     {
       "raceId": "agreeable-fairy-3401",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323648,7 +323647,7 @@
     },
     {
       "raceId": "prudent-spirit-3367",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323709,7 +323708,7 @@
     },
     {
       "raceId": "brainy-guay-3305",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323782,7 +323781,7 @@
     },
     {
       "raceId": "dynamax-gibdo-6725",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323813,7 +323812,7 @@
     },
     {
       "raceId": "sunken-rupee-7712",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323850,7 +323849,7 @@
     },
     {
       "raceId": "good-kotake-0699",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323899,7 +323898,7 @@
     },
     {
       "raceId": "overpowered-beamos-5182",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323918,7 +323917,7 @@
     },
     {
       "raceId": "chaotic-gohma-0565",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323949,7 +323948,7 @@
     },
     {
       "raceId": "graceful-serenade-4249",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323968,7 +323967,7 @@
     },
     {
       "raceId": "amazing-bosskey-9559",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -323999,7 +323998,7 @@
     },
     {
       "raceId": "witty-cojiro-0426",
-      "version": "10.0",
+      "version": "10",
       "type": "short",
       "players": [
         {
@@ -324024,7 +324023,7 @@
     },
     {
       "raceId": "elegant-dampe-8693",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -324122,7 +324121,7 @@
     },
     {
       "raceId": "powerful-lizalfos-1078",
-      "version": "10.0",
+      "version": "10",
       "type": "short",
       "players": [
         {
@@ -324147,7 +324146,7 @@
     },
     {
       "raceId": "quick-fish-4716",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -324202,7 +324201,7 @@
     },
     {
       "raceId": "sleepy-medallion-5509",
-      "version": "10.0",
+      "version": "10",
       "type": "short",
       "players": [
         {
@@ -324221,7 +324220,7 @@
     },
     {
       "raceId": "disco-bongobongo-4438",
-      "version": "10.0",
+      "version": "10",
       "type": "short",
       "players": [
         {
@@ -324246,7 +324245,7 @@
     },
     {
       "raceId": "curious-pocketegg-5467",
-      "version": "10.0",
+      "version": "10",
       "type": "blackout",
       "players": [
         {
@@ -324265,7 +324264,7 @@
     },
     {
       "raceId": "trusty-requiem-2122",
-      "version": "10.0",
+      "version": "10",
       "type": "short",
       "players": [
         {
@@ -324284,7 +324283,7 @@
     },
     {
       "raceId": "agreeable-stalfos-7545",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -324303,7 +324302,7 @@
     },
     {
       "raceId": "gentle-skullkid-2864",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -324376,7 +324375,7 @@
     },
     {
       "raceId": "smart-wallet-6867",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -324419,7 +324418,7 @@
     },
     {
       "raceId": "eager-anubis-4198",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -324438,7 +324437,7 @@
     },
     {
       "raceId": "dizzy-gohma-6953",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -324493,7 +324492,7 @@
     },
     {
       "raceId": "clever-barinade-8259",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -324518,7 +324517,7 @@
     },
     {
       "raceId": "lucky-peahat-1395",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
@@ -324597,7 +324596,7 @@
     },
     {
       "raceId": "obedient-din-4875",
-      "version": "10.0",
+      "version": "10",
       "type": "normal",
       "players": [
         {
