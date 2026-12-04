@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13159,
-  "playerResultCount": 58247,
-  "validTimedResultCount": 47943,
+  "raceCount": 13165,
+  "playerResultCount": 58264,
+  "validTimedResultCount": 47959,
   "types": [
     "BQ",
     "Challenge",
@@ -441666,6 +441666,150 @@
           "username": "WickedGligar",
           "rank": null,
           "timeSeconds": null,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "speedy-cojiro-8907",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "TKC",
+          "rank": 1,
+          "timeSeconds": 3814,
+          "rowCol": "---"
+        },
+        {
+          "username": "hayafo",
+          "rank": 2,
+          "timeSeconds": 4014,
+          "rowCol": "---"
+        },
+        {
+          "username": "sva",
+          "rank": 3,
+          "timeSeconds": 4778,
+          "rowCol": "---"
+        },
+        {
+          "username": "tsundererar",
+          "rank": 4,
+          "timeSeconds": 5764,
+          "rowCol": "---"
+        },
+        {
+          "username": "plasma-parse",
+          "rank": 5,
+          "timeSeconds": 7189,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "grumpy-colossus-5404",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "Eggmeister",
+          "rank": 1,
+          "timeSeconds": 5149,
+          "rowCol": "---"
+        },
+        {
+          "username": "triforce3250",
+          "rank": 2,
+          "timeSeconds": 5243,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "zany-rauru-4793",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "skepticole",
+          "rank": 1,
+          "timeSeconds": 4864,
+          "rowCol": "---"
+        },
+        {
+          "username": "CoffeePot",
+          "rank": 2,
+          "timeSeconds": 5500,
+          "rowCol": "---"
+        },
+        {
+          "username": "dot64",
+          "rank": 3,
+          "timeSeconds": 7383,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "graceful-likelike-6166",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "skepticole",
+          "rank": 1,
+          "timeSeconds": 4958,
+          "rowCol": "---"
+        },
+        {
+          "username": "Eggmeister",
+          "rank": null,
+          "timeSeconds": null,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "invincible-rupee-6952",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "PsyMarth",
+          "rank": 1,
+          "timeSeconds": 7798,
+          "rowCol": "---"
+        },
+        {
+          "username": "Midboss",
+          "rank": 2,
+          "timeSeconds": 8710,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "fortunate-skulltula-9670",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "Midboss",
+          "rank": 1,
+          "timeSeconds": 6979,
+          "rowCol": "---"
+        },
+        {
+          "username": "PsyMarth",
+          "rank": 2,
+          "timeSeconds": 7164,
+          "rowCol": "---"
+        },
+        {
+          "username": "Countdown",
+          "rank": 3,
+          "timeSeconds": 7195,
           "rowCol": "---"
         }
       ]
