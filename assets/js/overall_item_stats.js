@@ -9,19 +9,20 @@ async function loadOverallItemStats() {
     ];
 
     const columns = [
-        { key: "appearances", label: "Appearances", type: "number", defaultVisible: true },
+        { key: "appearances", label: "Boards", type: "number", defaultVisible: true },
         { key: "frequency", label: "Frequency", type: "percent", defaultVisible: true },
         { key: "used", label: "Picked", type: "number", defaultVisible: true },
         { key: "ratio", label: "Ratio", type: "ratio", defaultVisible: true },
-        { key: "wins", label: "Wins", type: "number", defaultVisible: true },
+        { key: "wins", label: "Wins", type: "number", defaultVisible: false },
         { key: "winPercent", label: "Win%", type: "percent", defaultVisible: true },
         { key: "top3Finishes", label: "Top 3 Finishes", type: "number", defaultVisible: false },
-        { key: "totalTimeSeconds", label: "Total Time", type: "duration", defaultVisible: false },
-        { key: "averageTimeSeconds", label: "Average Time", type: "duration", defaultVisible: false },
         { key: "bestTimeSeconds", label: "Best Time", type: "duration", defaultVisible: false },
         { key: "worstTimeSeconds", label: "Worst Time", type: "duration", defaultVisible: false },
+        { key: "averageTimeSeconds", label: "Average Time", type: "duration", defaultVisible: false },
         { key: "medianTimeSeconds", label: "Median Time", type: "duration", defaultVisible: true },
-        { key: "underTarget", label: "Under Target", type: "number", defaultVisible: false }
+        { key: "totalTimeSeconds", label: "Total Time", type: "duration", defaultVisible: false },
+        { key: "underTarget", label: "<1:15", type: "number", defaultVisible: false },
+        { key: "underTargetPercent", label: "<1:15%", type: "percent", defaultVisible: true }
     ];
 
     let groups = [];
@@ -90,6 +91,9 @@ async function loadOverallItemStats() {
         }
         if (key === "winPercent") {
             return item.used ? item.wins / item.used * 100 : 0;
+        }
+        if (key === "underTargetPercent") {
+            return item.used ? item.underTarget / item.used * 100 : 0;
         }
         return item[key] ?? null;
     }
@@ -494,10 +498,10 @@ async function loadOverallItemStats() {
             "p",
             "h2h-table-note",
             "Select a column heading to sort. Select it again to reverse the sort order. " +
-            "The table displays 100 items per page. Ratio is Used divided by Appearances; " +
-            "Win% is Wins divided by Picked; Frequency is Appearances divided by Boards. Under " +
+            "The table displays 100 items per page. Ratio is Picked divided by Boards; " +
+            "Win% is Wins divided by Picked; Frequency is Boards divided by total Boards. " +
             (targetSeconds ? underTargetLabel : targetText) +
-            " counts completed normal-bingo results only."
+            " counts completed normal-bingo results only; its percentage is the share of Picked results."
         );
 
         const summary = makeElement(
@@ -561,6 +565,8 @@ async function loadOverallItemStats() {
                 ? targetHours + ":" + String(remainingMinutes).padStart(2, "0")
                 : String(targetMinutes));
             targetColumn.label = underTargetLabel;
+            const targetPercentColumn = columns.find(column => column.key === "underTargetPercent");
+            if (targetPercentColumn) targetPercentColumn.label = underTargetLabel + "%";
         }
         selectedVersions = new Set(getVersionsForSelectedType());
         buildControls();
