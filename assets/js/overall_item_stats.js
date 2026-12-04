@@ -690,10 +690,53 @@ async function loadOverallItemStats() {
             throw new Error('The JSON file does not contain a "groups" array.');
         }
 
-        groups = data.groups.filter(group =>
+        if (data.schemaVersion !== 2 || !Array.isArray(data.itemNames)) {
+            throw new Error("The item statistics file uses an older format. Regenerate overall_item_stats.json with the updated Python script.");
+        }
+
+        const itemNames = data.itemNames;
+
+        // Decode the compact numeric-array format into the objects used by the table.
+        groups = data.groups.map(group => {
+            if (!Array.isArray(group) || group.length < 6 || !Array.isArray(group[5])) {
+                return null;
+            }
+
+            const [type, version, date, raceCount, boardCount, itemRows] = group;
+
+            const items = itemRows.map(row => {
+                if (!Array.isArray(row) || row.length < 8) return null;
+
+                const [
+                    itemIndex,
+                    appearances,
+                    used,
+                    wins,
+                    top3Finishes,
+                    totalTimeSeconds,
+                    underTarget,
+                    times
+                ] = row;
+
+                const item = itemNames[itemIndex];
+                if (typeof item !== "string") return null;
+
+                return {
+                    item,
+                    appearances,
+                    used,
+                    wins,
+                    top3Finishes,
+                    totalTimeSeconds,
+                    underTarget,
+                    times: Array.isArray(times) ? times : []
+                };
+            }).filter(Boolean);
+
+            return { type, version: String(version), date, raceCount, boardCount, items };
+        }).filter(group =>
             group &&
-            ["normal", "short", "anti"].includes(group.type) &&
-            Array.isArray(group.items)
+            ["normal", "short", "anti"].includes(group.type)
         );
 
         if (!groups.length) {
