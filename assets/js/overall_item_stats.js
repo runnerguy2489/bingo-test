@@ -28,6 +28,12 @@ async function loadOverallItemStats() {
     let groups = [];
     let selectedType = "normal";
     let selectedVersions = new Set();
+    let selectedStartDate = "";
+    let selectedEndDate = "";
+    let selectedTimePreset = "all";
+    let timePresetButtons = [];
+    let startDateInput = null;
+    let endDateInput = null;
     let visibleColumns = new Set(
         columns.filter(column => column.defaultVisible).map(column => column.key)
     );
@@ -39,6 +45,70 @@ async function loadOverallItemStats() {
 
     const number = value => Number(value || 0).toLocaleString();
     const percent = value => Number(value || 0).toFixed(2) + "%";
+
+    function getTodayISO() {
+        const now = new Date();
+        const local = new Date(now.getTime() - now.getTimezoneOffset() * 60000);
+        return local.toISOString().slice(0, 10);
+    }
+
+    const EARLIEST_BINGO_DATE = "2010-11-07";
+
+    function addDaysToISO(dateISO, days) {
+        const date = new Date(dateISO + "T12:00:00");
+        date.setDate(date.getDate() + days);
+        return [
+            date.getFullYear(),
+            String(date.getMonth() + 1).padStart(2, "0"),
+            String(date.getDate()).padStart(2, "0")
+        ].join("-");
+    }
+
+    function subtractOneYear(dateISO) {
+        const [year, month, day] = dateISO.split("-").map(Number);
+        const target = new Date(year - 1, month - 1, day);
+        if (target.getMonth() !== month - 1) target.setDate(0);
+        return [
+            target.getFullYear(),
+            String(target.getMonth() + 1).padStart(2, "0"),
+            String(target.getDate()).padStart(2, "0")
+        ].join("-");
+    }
+
+    function updateTimePresetButtons() {
+        timePresetButtons.forEach(button => {
+            const active = button.dataset.preset === selectedTimePreset;
+            button.classList.toggle("active", active);
+            button.setAttribute("aria-pressed", String(active));
+        });
+    }
+
+    function applyTimePreset(preset) {
+        const today = getTodayISO();
+        selectedTimePreset = preset;
+        selectedEndDate = today;
+        switch (preset) {
+            case "30": selectedStartDate = addDaysToISO(today, -29); break;
+            case "90": selectedStartDate = addDaysToISO(today, -89); break;
+            case "year": selectedStartDate = subtractOneYear(today); break;
+            case "ytd": selectedStartDate = today.slice(0, 4) + "-01-01"; break;
+            case "all": selectedStartDate = EARLIEST_BINGO_DATE; break;
+            default:
+                selectedStartDate = EARLIEST_BINGO_DATE;
+                selectedTimePreset = "all";
+        }
+        if (startDateInput) startDateInput.value = selectedStartDate;
+        if (endDateInput) endDateInput.value = selectedEndDate;
+        updateTimePresetButtons();
+        currentPage = 1;
+        refresh();
+    }
+
+    function applyInitialAllTimeRange() {
+        selectedStartDate = EARLIEST_BINGO_DATE;
+        selectedEndDate = getTodayISO();
+        selectedTimePreset = "all";
+    }
 
     function formatDuration(totalSeconds) {
         if (totalSeconds === null || totalSeconds === undefined || !Number.isFinite(Number(totalSeconds))) {
@@ -151,10 +221,15 @@ async function loadOverallItemStats() {
 
     function calculateItemStats() {
         const itemMap = new Map();
-        const filteredGroups = groups.filter(group =>
-            group.type === selectedType &&
-            selectedVersions.has(String(group.version))
-        );
+        const dateRangeValid = selectedStartDate && selectedEndDate &&
+            selectedStartDate <= selectedEndDate;
+        const filteredGroups = groups.filter(group => {
+            const typeMatches = group.type === selectedType;
+            const versionMatches = selectedVersions.has(String(group.version));
+            if (selectedTimePreset === "all") return typeMatches && versionMatches;
+            return typeMatches && versionMatches && dateRangeValid &&
+                group.date >= selectedStartDate && group.date <= selectedEndDate;
+        });
 
         let raceCount = 0;
         let boardCount = 0;
@@ -234,6 +309,10 @@ async function loadOverallItemStats() {
         }));
     }
 
+    function isBetaVersion(version) {
+        return String(version).toLowerCase().startsWith("beta");
+    }
+
     function buildControls() {
         const controls = makeElement("div", "player-stats-controls");
 
@@ -265,6 +344,54 @@ async function loadOverallItemStats() {
         const versionOptions = makeElement("div", "player-stats-version-options");
         versionGroup.append(versionHeading, versionOptions);
 
+        const timeGroup = makeElement("div", "player-stats-control-group player-stats-time-group");
+        const timeHeading = makeElement("div", "player-stats-control-label", "Time");
+        const presetContainer = makeElement("div", "player-stats-time-presets");
+        const presets = [
+            ["30", "Past 30 Days"],
+            ["90", "Past 90 Days"],
+            ["year", "Past Year"],
+            ["ytd", "YTD"],
+            ["all", "All Time"]
+        ];
+        timePresetButtons = presets.map(([preset, label]) => {
+            const button = makeElement("button", "player-stats-time-preset", label);
+            button.type = "button";
+            button.dataset.preset = preset;
+            button.addEventListener("click", () => applyTimePreset(preset));
+            presetContainer.appendChild(button);
+            return button;
+        });
+
+        const dateInputs = makeElement("div", "player-stats-date-inputs");
+        const startField = makeElement("label", "player-stats-date-field", "Start date");
+        startDateInput = makeElement("input", "player-stats-date-input");
+        startDateInput.type = "date";
+        startDateInput.value = selectedStartDate;
+        startDateInput.addEventListener("change", () => {
+            selectedStartDate = startDateInput.value;
+            selectedTimePreset = "custom";
+            updateTimePresetButtons();
+            currentPage = 1;
+            refresh();
+        });
+        startField.appendChild(startDateInput);
+
+        const endField = makeElement("label", "player-stats-date-field", "End date");
+        endDateInput = makeElement("input", "player-stats-date-input");
+        endDateInput.type = "date";
+        endDateInput.value = selectedEndDate;
+        endDateInput.addEventListener("change", () => {
+            selectedEndDate = endDateInput.value;
+            selectedTimePreset = "custom";
+            updateTimePresetButtons();
+            currentPage = 1;
+            refresh();
+        });
+        endField.appendChild(endDateInput);
+        dateInputs.append(startField, endField);
+        timeGroup.append(timeHeading, presetContainer, dateInputs);
+
         const columnGroup = makeElement("details", "player-stats-column-details");
         columnGroup.open = true;
         const columnSummary = makeElement("summary", "", "Choose columns");
@@ -289,7 +416,8 @@ async function loadOverallItemStats() {
         });
 
         columnGroup.append(columnSummary, columnOptions);
-        controls.append(typeGroup, versionGroup, columnGroup);
+        controls.append(typeGroup, versionGroup, timeGroup, columnGroup);
+        updateTimePresetButtons();
         container.replaceChildren(controls);
         renderVersionOptions();
     }
@@ -299,6 +427,8 @@ async function loadOverallItemStats() {
         versionOptions.replaceChildren();
 
         const versions = getVersionsForSelectedType();
+        const betaVersions = versions.filter(isBetaVersion);
+        const regularVersions = versions.filter(version => !isBetaVersion(version));
         const allSelected = versions.length > 0 &&
             versions.every(version => selectedVersions.has(version));
 
@@ -315,17 +445,32 @@ async function loadOverallItemStats() {
         versionOptions.appendChild(allLabel);
 
         const versionList = makeElement("div", "player-stats-version-list");
-        versions.forEach(version => {
+
+        if (betaVersions.length) {
+            const betaLabel = makeElement("label", "player-stats-checkbox");
+            const betaCheckbox = document.createElement("input");
+            betaCheckbox.type = "checkbox";
+            betaCheckbox.checked = betaVersions.every(version => selectedVersions.has(version));
+            betaCheckbox.addEventListener("change", () => {
+                betaVersions.forEach(version => {
+                    if (betaCheckbox.checked) selectedVersions.add(version);
+                    else selectedVersions.delete(version);
+                });
+                currentPage = 1;
+                refresh();
+            });
+            betaLabel.append(betaCheckbox, document.createTextNode("Beta versions"));
+            versionList.appendChild(betaLabel);
+        }
+
+        regularVersions.forEach(version => {
             const label = makeElement("label", "player-stats-checkbox");
             const checkbox = document.createElement("input");
             checkbox.type = "checkbox";
             checkbox.checked = selectedVersions.has(version);
             checkbox.addEventListener("change", () => {
-                if (checkbox.checked) {
-                    selectedVersions.add(version);
-                } else {
-                    selectedVersions.delete(version);
-                }
+                if (checkbox.checked) selectedVersions.add(version);
+                else selectedVersions.delete(version);
                 currentPage = 1;
                 refresh();
             });
@@ -569,7 +714,11 @@ async function loadOverallItemStats() {
             if (targetPercentColumn) targetPercentColumn.label = underTargetLabel + "%";
         }
         selectedVersions = new Set(getVersionsForSelectedType());
+        applyInitialAllTimeRange();
         buildControls();
+        if (startDateInput) startDateInput.value = selectedStartDate;
+        if (endDateInput) endDateInput.value = selectedEndDate;
+        updateTimePresetButtons();
         refresh();
     } catch (error) {
         container.replaceChildren(
