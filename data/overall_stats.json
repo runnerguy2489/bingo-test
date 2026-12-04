@@ -205,16 +205,16 @@
       "count": 80
     },
     {
-      "version": "Unknown",
-      "count": 79
-    },
-    {
       "version": "9.4",
       "count": 77
     },
     {
       "version": "beta0.9.6.1-j",
       "count": 64
+    },
+    {
+      "version": "ss1",
+      "count": 63
     },
     {
       "version": "beta0.9.6.2-j",
@@ -255,6 +255,10 @@
     {
       "version": "beta0.9.6.0-j",
       "count": 20
+    },
+    {
+      "version": "team",
+      "count": 16
     },
     {
       "version": "1.1",
