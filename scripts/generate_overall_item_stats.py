@@ -115,6 +115,7 @@ def build_item_stats(data):
 
         group_key = (bingo_type, str(version))
 
+        groups[group_key]  # Ensure dates with no usable board still appear in the time-filtered totals.
         race_counts[group_key] += 1
 
         goals = race.get("goals") or []
