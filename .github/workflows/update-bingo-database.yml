@@ -47,7 +47,7 @@ jobs:
 
           timestamp = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
           Path("data/last_updated.json").write_text(
-              json.dumps({"lastUpdatedUtc": timestamp}, indent=2) + "\\n",
+              json.dumps({"lastUpdatedUtc": timestamp}, indent=2) + "\n",
               encoding="utf-8"
           )
           print(f"Last successful update: {timestamp}")
