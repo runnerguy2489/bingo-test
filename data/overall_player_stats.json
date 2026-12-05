@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "all_bingo_activity.json.gz",
-  "raceCount": 13165,
-  "playerResultCount": 58264,
+  "raceCount": 13166,
+  "playerResultCount": 58267,
   "playerCount": 1268,
   "players": [
     {
@@ -2097,14 +2097,14 @@
     },
     {
       "player": "Countdown",
-      "bingosEntered": 185,
-      "completions": 134,
+      "bingosEntered": 186,
+      "completions": 135,
       "forfeits": 51,
       "wins": 24,
-      "top3Finishes": 93,
-      "totalTimeSeconds": 845948,
-      "completionPercent": 72.43,
-      "winPercent": 12.97
+      "top3Finishes": 94,
+      "totalTimeSeconds": 853363,
+      "completionPercent": 72.58,
+      "winPercent": 12.9
     },
     {
       "player": "countdown42",
@@ -7355,14 +7355,14 @@
     },
     {
       "player": "Midboss",
-      "bingosEntered": 123,
-      "completions": 104,
+      "bingosEntered": 124,
+      "completions": 105,
       "forfeits": 19,
       "wins": 56,
-      "top3Finishes": 98,
-      "totalTimeSeconds": 776288,
-      "completionPercent": 84.55,
-      "winPercent": 45.53
+      "top3Finishes": 99,
+      "totalTimeSeconds": 783112,
+      "completionPercent": 84.68,
+      "winPercent": 45.16
     },
     {
       "player": "midboss",
@@ -9148,14 +9148,14 @@
     },
     {
       "player": "PsyMarth",
-      "bingosEntered": 912,
-      "completions": 843,
+      "bingosEntered": 913,
+      "completions": 844,
       "forfeits": 69,
-      "wins": 86,
-      "top3Finishes": 307,
-      "totalTimeSeconds": 5270260,
-      "completionPercent": 92.43,
-      "winPercent": 9.43
+      "wins": 87,
+      "top3Finishes": 308,
+      "totalTimeSeconds": 5276663,
+      "completionPercent": 92.44,
+      "winPercent": 9.53
     },
     {
       "player": "PSYMystic",

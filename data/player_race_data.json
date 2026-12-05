@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13165,
-  "playerResultCount": 58264,
-  "validTimedResultCount": 47959,
+  "raceCount": 13166,
+  "playerResultCount": 58267,
+  "validTimedResultCount": 47962,
   "types": [
     "BQ",
     "Challenge",
@@ -441810,6 +441810,31 @@
           "username": "Countdown",
           "rank": 3,
           "timeSeconds": 7195,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "mysterious-bulletbag-1140",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "PsyMarth",
+          "rank": 1,
+          "timeSeconds": 6403,
+          "rowCol": "---"
+        },
+        {
+          "username": "Midboss",
+          "rank": 2,
+          "timeSeconds": 6824,
+          "rowCol": "---"
+        },
+        {
+          "username": "Countdown",
+          "rank": 3,
+          "timeSeconds": 7415,
           "rowCol": "---"
         }
       ]
