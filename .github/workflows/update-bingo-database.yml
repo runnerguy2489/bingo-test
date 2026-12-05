@@ -38,6 +38,21 @@ jobs:
       - name: Generate website JSON files
         run: python -u scripts/Generate_Data_From_Master.py
 
+      - name: Write successful update timestamp
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          timestamp = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+          Path("data/last_updated.json").write_text(
+              json.dumps({"lastUpdatedUtc": timestamp}, indent=2) + "\\n",
+              encoding="utf-8"
+          )
+          print(f"Last successful update: {timestamp}")
+          PY
+
       - name: Commit updated database and website data
         run: |
           git config user.name "github-actions[bot]"
