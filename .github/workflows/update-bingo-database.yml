@@ -51,7 +51,8 @@ jobs:
             data/overall_player_stats.json \
             data/overall_stats.json \
             data/player_profile_stats.json \
-            data/player_race_data.json
+            data/player_race_data.json \
+            data/player_race_dates.json
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
