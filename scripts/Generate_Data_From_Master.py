@@ -17,8 +17,6 @@ from statistics import mean
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 
-# Supports running this script from either the scripts/ folder
-# or the repository root.
 if SCRIPT_DIR.name.lower() == "scripts":
     ROOT_DIR = SCRIPT_DIR.parent
 else:
@@ -260,9 +258,6 @@ def generate_head_to_head(races):
 
 def generate_overall_item_stats(races):
 
-    # Store one compact group per bingo type, version, and race date.
-    # Item names are stored once in a global dictionary; each group's item
-    # statistics are numeric arrays that reference that dictionary by index.
     groups = defaultdict(dict)
     race_counts = defaultdict(int)
     board_counts = defaultdict(int)
@@ -346,7 +341,6 @@ def generate_overall_item_stats(races):
                 ):
                     stats["underTarget"] += 1
 
-    # The item dictionary is global, so each item name is written only once.
     item_names = sorted(
         {
             item
@@ -355,6 +349,7 @@ def generate_overall_item_stats(races):
         },
         key=str.casefold
     )
+
     item_indexes = {
         item: index
         for index, item in enumerate(item_names)
@@ -377,9 +372,6 @@ def generate_overall_item_stats(races):
 
             stats = item_stats[item]
 
-            # Row layout:
-            # [itemIndex, appearances, used, wins, top3Finishes,
-            #  totalTimeSeconds, underTarget, sortedTimes]
             item_rows.append([
                 item_indexes[item],
                 stats["appearances"],
@@ -391,8 +383,6 @@ def generate_overall_item_stats(races):
                 sorted(stats["times"])
             ])
 
-        # Group layout:
-        # [type, version, date, raceCount, boardCount, itemRows]
         output_groups.append([
             bingo_type,
             version,
@@ -417,7 +407,6 @@ def generate_overall_item_stats(races):
         "groups": output_groups
     }
 
-    # Compact JSON is essential here: the file contains many date/item rows.
     write_json("overall_item_stats.json", output, compact=True)
 
     return output
@@ -530,8 +519,6 @@ def generate_overall_stats(races):
         if is_valid_time(player.get("timeSeconds"))
     ]
 
-    # Preserve the original definition of a forfeit:
-    # a result whose timeSeconds is explicitly None.
     forfeits = [
         player for player in all_players
         if player.get("timeSeconds") is None
@@ -831,6 +818,45 @@ def generate_player_race_data(races):
 
 
 # ============================================================
+# 8. PLAYER RACE DATE INDEX
+# Output: player_race_dates.json
+# ============================================================
+
+def generate_player_race_dates(races):
+
+    race_dates = {}
+
+    for race in races:
+
+        race_id = race.get("raceId")
+        race_date = race.get("date")
+
+        if race_id is None:
+            raise ValueError(
+                "A race is missing its raceId. "
+                "Cannot generate player_race_dates.json."
+            )
+
+        if not isinstance(race_date, str) or not race_date.strip():
+            raise ValueError(
+                f"Race {race_id} is missing a valid date. "
+                "Cannot generate player_race_dates.json."
+            )
+
+        race_dates[str(race_id)] = race_date
+
+    if len(race_dates) != len(races):
+        raise ValueError(
+            "Duplicate race IDs found while generating "
+            "player_race_dates.json."
+        )
+
+    write_json("player_race_dates.json", race_dates, compact=True)
+
+    return race_dates
+
+
+# ============================================================
 # MAIN
 # ============================================================
 
@@ -848,7 +874,6 @@ def main():
 
     print(f"\nReading master archive: {MASTER_FILE.name}")
 
-    # Read the compressed JSON directly.
     with gzip.open(MASTER_FILE, "rt", encoding="utf-8") as file:
         source_data = json.load(file)
 
@@ -889,6 +914,7 @@ def main():
     generate_overall_stats(races)
     generate_player_profile_stats(races)
     generate_player_race_data(races)
+    generate_player_race_dates(races)
 
     print()
     print("==============================================")
@@ -896,7 +922,7 @@ def main():
     print("==============================================")
     print(f"Races processed:        {len(races):,}")
     print(f"Player results:         {player_result_count:,}")
-    print("JSON files generated:   7")
+    print("JSON files generated:   8")
     print(f"Output folder:          {DATA_DIR}")
     print("==============================================")
 
