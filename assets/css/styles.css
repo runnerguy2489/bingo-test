@@ -1148,3 +1148,12 @@ h2 {
 @media (max-width: 600px) {
     .profile-time-controls { padding: 16px; }
 }
+
+
+/* Site-wide last successful data update timestamp */
+.last-updated {
+    color: #999999;
+    font-size: 12px;
+    margin: 7px 0 0;
+    font-variant-numeric: tabular-nums;
+}
