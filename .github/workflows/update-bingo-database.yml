@@ -67,7 +67,7 @@ jobs:
             data/overall_stats.json \
             data/player_profile_stats.json \
             data/player_race_data.json \
-            data/player_race_dates.json \\
+            data/player_race_dates.json \
             data/last_updated.json
 
           if git diff --cached --quiet; then
