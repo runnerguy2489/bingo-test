@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13166,
-  "playerResultCount": 58267,
-  "validTimedResultCount": 47962,
+  "raceCount": 13168,
+  "playerResultCount": 58272,
+  "validTimedResultCount": 47967,
   "types": [
     "BQ",
     "Challenge",
@@ -441835,6 +441835,50 @@
           "username": "Countdown",
           "rank": 3,
           "timeSeconds": 7415,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "fortunate-farore-9988",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "skepticole",
+          "rank": 1,
+          "timeSeconds": 4221,
+          "rowCol": "---"
+        },
+        {
+          "username": "Kurt",
+          "rank": 2,
+          "timeSeconds": 6061,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "odd-sapphire-1866",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "tob3000",
+          "rank": 1,
+          "timeSeconds": 3985,
+          "rowCol": "---"
+        },
+        {
+          "username": "skepticole",
+          "rank": 2,
+          "timeSeconds": 4825,
+          "rowCol": "---"
+        },
+        {
+          "username": "Kurt",
+          "rank": 3,
+          "timeSeconds": 5453,
           "rowCol": "---"
         }
       ]

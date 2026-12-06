@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "all_bingo_activity.json.gz",
-  "raceCount": 13166,
-  "playerResultCount": 58267,
+  "raceCount": 13168,
+  "playerResultCount": 58272,
   "playerCount": 1268,
   "players": [
     {
@@ -6332,14 +6332,14 @@
     },
     {
       "player": "Kurt",
-      "bingosEntered": 79,
-      "completions": 70,
+      "bingosEntered": 81,
+      "completions": 72,
       "forfeits": 9,
       "wins": 2,
-      "top3Finishes": 40,
-      "totalTimeSeconds": 455904,
-      "completionPercent": 88.61,
-      "winPercent": 2.53
+      "top3Finishes": 42,
+      "totalTimeSeconds": 467418,
+      "completionPercent": 88.89,
+      "winPercent": 2.47
     },
     {
       "player": "kyled103",
@@ -10556,14 +10556,14 @@
     },
     {
       "player": "skepticole",
-      "bingosEntered": 323,
-      "completions": 291,
+      "bingosEntered": 325,
+      "completions": 293,
       "forfeits": 32,
-      "wins": 95,
-      "top3Finishes": 244,
-      "totalTimeSeconds": 1544234,
-      "completionPercent": 90.09,
-      "winPercent": 29.41
+      "wins": 96,
+      "top3Finishes": 246,
+      "totalTimeSeconds": 1553280,
+      "completionPercent": 90.15,
+      "winPercent": 29.54
     },
     {
       "player": "skippito",
@@ -12041,14 +12041,14 @@
     },
     {
       "player": "tob3000",
-      "bingosEntered": 912,
-      "completions": 901,
+      "bingosEntered": 913,
+      "completions": 902,
       "forfeits": 11,
-      "wins": 558,
-      "top3Finishes": 784,
-      "totalTimeSeconds": 4174352,
-      "completionPercent": 98.79,
-      "winPercent": 61.18
+      "wins": 559,
+      "top3Finishes": 785,
+      "totalTimeSeconds": 4178337,
+      "completionPercent": 98.8,
+      "winPercent": 61.23
     },
     {
       "player": "Tobey",
