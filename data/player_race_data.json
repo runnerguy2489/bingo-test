@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13168,
-  "playerResultCount": 58272,
-  "validTimedResultCount": 47967,
+  "raceCount": 13169,
+  "playerResultCount": 58274,
+  "validTimedResultCount": 47969,
   "types": [
     "BQ",
     "Challenge",
@@ -441879,6 +441879,25 @@
           "username": "Kurt",
           "rank": 3,
           "timeSeconds": 5453,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "intrepid-bongobongo-9483",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "tob3000",
+          "rank": 1,
+          "timeSeconds": 4356,
+          "rowCol": "---"
+        },
+        {
+          "username": "skepticole",
+          "rank": 2,
+          "timeSeconds": 5489,
           "rowCol": "---"
         }
       ]
