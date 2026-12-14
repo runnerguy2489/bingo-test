@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13169,
-  "playerResultCount": 58274,
-  "validTimedResultCount": 47969,
+  "raceCount": 13170,
+  "playerResultCount": 58276,
+  "validTimedResultCount": 47970,
   "types": [
     "BQ",
     "Challenge",
@@ -441898,6 +441898,25 @@
           "username": "skepticole",
           "rank": 2,
           "timeSeconds": 5489,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "legendary-rauru-1868",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "skepticole",
+          "rank": 1,
+          "timeSeconds": 4973,
+          "rowCol": "---"
+        },
+        {
+          "username": "dot64",
+          "rank": null,
+          "timeSeconds": null,
           "rowCol": "---"
         }
       ]

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "all_bingo_activity.json.gz",
-  "raceCount": 13169,
-  "playerResultCount": 58274,
+  "raceCount": 13170,
+  "playerResultCount": 58276,
   "playerCount": 1268,
   "players": [
     {
@@ -2724,13 +2724,13 @@
     },
     {
       "player": "dot64",
-      "bingosEntered": 61,
+      "bingosEntered": 62,
       "completions": 22,
-      "forfeits": 39,
+      "forfeits": 40,
       "wins": 0,
       "top3Finishes": 14,
       "totalTimeSeconds": 213390,
-      "completionPercent": 36.07,
+      "completionPercent": 35.48,
       "winPercent": 0.0
     },
     {
@@ -10556,14 +10556,14 @@
     },
     {
       "player": "skepticole",
-      "bingosEntered": 326,
-      "completions": 294,
+      "bingosEntered": 327,
+      "completions": 295,
       "forfeits": 32,
-      "wins": 96,
-      "top3Finishes": 247,
-      "totalTimeSeconds": 1558769,
-      "completionPercent": 90.18,
-      "winPercent": 29.45
+      "wins": 97,
+      "top3Finishes": 248,
+      "totalTimeSeconds": 1563742,
+      "completionPercent": 90.21,
+      "winPercent": 29.66
     },
     {
       "player": "skippito",
