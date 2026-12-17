@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "all_bingo_activity.json.gz",
-  "raceCount": 13170,
-  "playerResultCount": 58276,
+  "raceCount": 13178,
+  "playerResultCount": 58300,
   "playerCount": 1268,
   "players": [
     {
@@ -7135,14 +7135,14 @@
     },
     {
       "player": "mathias8750",
-      "bingosEntered": 104,
-      "completions": 96,
+      "bingosEntered": 112,
+      "completions": 104,
       "forfeits": 8,
-      "wins": 19,
-      "top3Finishes": 69,
-      "totalTimeSeconds": 312022,
-      "completionPercent": 92.31,
-      "winPercent": 18.27
+      "wins": 22,
+      "top3Finishes": 77,
+      "totalTimeSeconds": 315235,
+      "completionPercent": 92.86,
+      "winPercent": 19.64
     },
     {
       "player": "matttinthehat",
@@ -9148,14 +9148,14 @@
     },
     {
       "player": "PsyMarth",
-      "bingosEntered": 913,
-      "completions": 844,
+      "bingosEntered": 921,
+      "completions": 852,
       "forfeits": 69,
-      "wins": 87,
-      "top3Finishes": 308,
-      "totalTimeSeconds": 5276663,
-      "completionPercent": 92.44,
-      "winPercent": 9.53
+      "wins": 89,
+      "top3Finishes": 316,
+      "totalTimeSeconds": 5280324,
+      "completionPercent": 92.51,
+      "winPercent": 9.66
     },
     {
       "player": "PSYMystic",
@@ -9731,14 +9731,14 @@
     },
     {
       "player": "Roseatia",
-      "bingosEntered": 117,
-      "completions": 108,
-      "forfeits": 9,
-      "wins": 35,
-      "top3Finishes": 86,
-      "totalTimeSeconds": 315195,
-      "completionPercent": 92.31,
-      "winPercent": 29.91
+      "bingosEntered": 125,
+      "completions": 115,
+      "forfeits": 10,
+      "wins": 38,
+      "top3Finishes": 93,
+      "totalTimeSeconds": 318023,
+      "completionPercent": 92.0,
+      "winPercent": 30.4
     },
     {
       "player": "RoseWater",

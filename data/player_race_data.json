@@ -1,15 +1,16 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13170,
-  "playerResultCount": 58276,
-  "validTimedResultCount": 47970,
+  "raceCount": 13178,
+  "playerResultCount": 58300,
+  "validTimedResultCount": 47993,
   "types": [
     "BQ",
     "Challenge",
     "Hex",
     "Low%",
     "Rando",
+    "UNKNOWN",
     "adult",
     "anti",
     "blackout",
@@ -25,6 +26,7 @@
     "team"
   ],
   "versions": [
+    "",
     "1",
     "1.1",
     "10",
@@ -441917,6 +441919,206 @@
           "username": "dot64",
           "rank": null,
           "timeSeconds": null,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "jammy-biri-0391",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "Roseatia",
+          "rank": 1,
+          "timeSeconds": 423,
+          "rowCol": "---"
+        },
+        {
+          "username": "PsyMarth",
+          "rank": 2,
+          "timeSeconds": 462,
+          "rowCol": "---"
+        },
+        {
+          "username": "mathias8750",
+          "rank": 3,
+          "timeSeconds": 545,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "pogtastic-cucco-9852",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "mathias8750",
+          "rank": 1,
+          "timeSeconds": 463,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": 2,
+          "timeSeconds": 513,
+          "rowCol": "---"
+        },
+        {
+          "username": "PsyMarth",
+          "rank": 3,
+          "timeSeconds": 519,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "witty-dampe-9602",
+      "version": "",
+      "type": "UNKNOWN",
+      "players": [
+        {
+          "username": "PsyMarth",
+          "rank": 1,
+          "timeSeconds": 344,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": 2,
+          "timeSeconds": 358,
+          "rowCol": "---"
+        },
+        {
+          "username": "mathias8750",
+          "rank": 3,
+          "timeSeconds": 360,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "hot-mushroom-0679",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "PsyMarth",
+          "rank": 1,
+          "timeSeconds": 313,
+          "rowCol": "---"
+        },
+        {
+          "username": "mathias8750",
+          "rank": 2,
+          "timeSeconds": 384,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": null,
+          "timeSeconds": null,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "witty-bombchu-9452",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "mathias8750",
+          "rank": 1,
+          "timeSeconds": 353,
+          "rowCol": "---"
+        },
+        {
+          "username": "PsyMarth",
+          "rank": 2,
+          "timeSeconds": 381,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": 3,
+          "timeSeconds": 400,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "salty-keese-5367",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "Roseatia",
+          "rank": 1,
+          "timeSeconds": 353,
+          "rowCol": "---"
+        },
+        {
+          "username": "mathias8750",
+          "rank": 2,
+          "timeSeconds": 397,
+          "rowCol": "---"
+        },
+        {
+          "username": "PsyMarth",
+          "rank": 3,
+          "timeSeconds": 515,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "funky-din-7816",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "Roseatia",
+          "rank": 1,
+          "timeSeconds": 349,
+          "rowCol": "---"
+        },
+        {
+          "username": "mathias8750",
+          "rank": 2,
+          "timeSeconds": 416,
+          "rowCol": "---"
+        },
+        {
+          "username": "PsyMarth",
+          "rank": 3,
+          "timeSeconds": 576,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "scrawny-zora-7412",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "mathias8750",
+          "rank": 1,
+          "timeSeconds": 295,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": 2,
+          "timeSeconds": 432,
+          "rowCol": "---"
+        },
+        {
+          "username": "PsyMarth",
+          "rank": 3,
+          "timeSeconds": 551,
           "rowCol": "---"
         }
       ]
