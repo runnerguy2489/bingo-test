@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "all_bingo_activity.json.gz",
-  "raceCount": 13178,
-  "playerResultCount": 58300,
+  "raceCount": 13180,
+  "playerResultCount": 58306,
   "playerCount": 1268,
   "players": [
     {
@@ -2724,13 +2724,13 @@
     },
     {
       "player": "dot64",
-      "bingosEntered": 62,
+      "bingosEntered": 63,
       "completions": 22,
-      "forfeits": 40,
+      "forfeits": 41,
       "wins": 0,
       "top3Finishes": 14,
       "totalTimeSeconds": 213390,
-      "completionPercent": 35.48,
+      "completionPercent": 34.92,
       "winPercent": 0.0
     },
     {
@@ -4099,14 +4099,14 @@
     },
     {
       "player": "goodgortho",
-      "bingosEntered": 154,
-      "completions": 126,
+      "bingosEntered": 155,
+      "completions": 127,
       "forfeits": 28,
       "wins": 31,
-      "top3Finishes": 103,
-      "totalTimeSeconds": 744233,
-      "completionPercent": 81.82,
-      "winPercent": 20.13
+      "top3Finishes": 104,
+      "totalTimeSeconds": 749393,
+      "completionPercent": 81.94,
+      "winPercent": 20.0
     },
     {
       "player": "goodybag",
@@ -9731,14 +9731,14 @@
     },
     {
       "player": "Roseatia",
-      "bingosEntered": 125,
-      "completions": 115,
+      "bingosEntered": 126,
+      "completions": 116,
       "forfeits": 10,
-      "wins": 38,
-      "top3Finishes": 93,
-      "totalTimeSeconds": 318023,
-      "completionPercent": 92.0,
-      "winPercent": 30.4
+      "wins": 39,
+      "top3Finishes": 94,
+      "totalTimeSeconds": 322411,
+      "completionPercent": 92.06,
+      "winPercent": 30.95
     },
     {
       "player": "RoseWater",
@@ -10556,14 +10556,14 @@
     },
     {
       "player": "skepticole",
-      "bingosEntered": 327,
-      "completions": 295,
+      "bingosEntered": 329,
+      "completions": 297,
       "forfeits": 32,
       "wins": 97,
-      "top3Finishes": 248,
-      "totalTimeSeconds": 1563742,
-      "completionPercent": 90.21,
-      "winPercent": 29.66
+      "top3Finishes": 250,
+      "totalTimeSeconds": 1574210,
+      "completionPercent": 90.27,
+      "winPercent": 29.48
     },
     {
       "player": "skippito",
@@ -12250,14 +12250,14 @@
     },
     {
       "player": "triforce3250",
-      "bingosEntered": 601,
-      "completions": 601,
+      "bingosEntered": 602,
+      "completions": 602,
       "forfeits": 0,
-      "wins": 331,
-      "top3Finishes": 543,
-      "totalTimeSeconds": 2807127,
+      "wins": 332,
+      "top3Finishes": 544,
+      "totalTimeSeconds": 2811569,
       "completionPercent": 100.0,
-      "winPercent": 55.07
+      "winPercent": 55.15
     },
     {
       "player": "Trisscorp",

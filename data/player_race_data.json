@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13178,
-  "playerResultCount": 58300,
-  "validTimedResultCount": 47993,
+  "raceCount": 13180,
+  "playerResultCount": 58306,
+  "validTimedResultCount": 47998,
   "types": [
     "BQ",
     "Challenge",
@@ -442119,6 +442119,56 @@
           "username": "PsyMarth",
           "rank": 3,
           "timeSeconds": 551,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "tactical-biggoron-3886",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "Roseatia",
+          "rank": 1,
+          "timeSeconds": 4388,
+          "rowCol": "---"
+        },
+        {
+          "username": "skepticole",
+          "rank": 2,
+          "timeSeconds": 5117,
+          "rowCol": "---"
+        },
+        {
+          "username": "goodgortho",
+          "rank": 3,
+          "timeSeconds": 5160,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "splendid-dekutree-9065",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "triforce3250",
+          "rank": 1,
+          "timeSeconds": 4442,
+          "rowCol": "---"
+        },
+        {
+          "username": "skepticole",
+          "rank": 2,
+          "timeSeconds": 5351,
+          "rowCol": "---"
+        },
+        {
+          "username": "dot64",
+          "rank": null,
+          "timeSeconds": null,
           "rowCol": "---"
         }
       ]
