@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13180,
-  "playerResultCount": 58306,
-  "validTimedResultCount": 47998,
+  "raceCount": 13181,
+  "playerResultCount": 58308,
+  "validTimedResultCount": 47999,
   "types": [
     "BQ",
     "Challenge",
@@ -442167,6 +442167,25 @@
         },
         {
           "username": "dot64",
+          "rank": null,
+          "timeSeconds": null,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "sunken-heartpiece-8450",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "skepticole",
+          "rank": 1,
+          "timeSeconds": 4981,
+          "rowCol": "---"
+        },
+        {
+          "username": "goodgortho",
           "rank": null,
           "timeSeconds": null,
           "rowCol": "---"
