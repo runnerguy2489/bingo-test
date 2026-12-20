@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13181,
-  "playerResultCount": 58308,
-  "validTimedResultCount": 47999,
+  "raceCount": 13182,
+  "playerResultCount": 58311,
+  "validTimedResultCount": 48002,
   "types": [
     "BQ",
     "Challenge",
@@ -442188,6 +442188,31 @@
           "username": "goodgortho",
           "rank": null,
           "timeSeconds": null,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "banzai-gossipstone-8089",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "tob3000",
+          "rank": 1,
+          "timeSeconds": 3908,
+          "rowCol": "---"
+        },
+        {
+          "username": "skepticole",
+          "rank": 2,
+          "timeSeconds": 4286,
+          "rowCol": "---"
+        },
+        {
+          "username": "Kurt",
+          "rank": 3,
+          "timeSeconds": 5917,
           "rowCol": "---"
         }
       ]
