@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13182,
-  "playerResultCount": 58311,
-  "validTimedResultCount": 48002,
+  "raceCount": 13189,
+  "playerResultCount": 58336,
+  "validTimedResultCount": 48026,
   "types": [
     "BQ",
     "Challenge",
@@ -442213,6 +442213,205 @@
           "username": "Kurt",
           "rank": 3,
           "timeSeconds": 5917,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "dynamax-koume-3029",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "skepticole",
+          "rank": 1,
+          "timeSeconds": 5415,
+          "rowCol": "---"
+        },
+        {
+          "username": "Kurt",
+          "rank": null,
+          "timeSeconds": null,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "fried-eyeballfrog-3325",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "mathias8750",
+          "rank": 1,
+          "timeSeconds": 110,
+          "rowCol": "---"
+        },
+        {
+          "username": "bradyONE",
+          "rank": 2,
+          "timeSeconds": 133,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": 3,
+          "timeSeconds": 166,
+          "rowCol": "---"
+        },
+        {
+          "username": "elijoot",
+          "rank": 4,
+          "timeSeconds": 260,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "overpowered-dekubaba-0978",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "mathias8750",
+          "rank": 1,
+          "timeSeconds": 94,
+          "rowCol": "---"
+        },
+        {
+          "username": "elijoot",
+          "rank": 2,
+          "timeSeconds": 116,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": 3,
+          "timeSeconds": 120,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "dynamax-scrub-9818",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "mathias8750",
+          "rank": 1,
+          "timeSeconds": 86,
+          "rowCol": "---"
+        },
+        {
+          "username": "bradyONE",
+          "rank": 2,
+          "timeSeconds": 114,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": 3,
+          "timeSeconds": 123,
+          "rowCol": "---"
+        },
+        {
+          "username": "elijoot",
+          "rank": 4,
+          "timeSeconds": 195,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "funky-boomerang-2406",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "mathias8750",
+          "rank": 1,
+          "timeSeconds": 103,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": 2,
+          "timeSeconds": 137,
+          "rowCol": "---"
+        },
+        {
+          "username": "bradyONE",
+          "rank": 3,
+          "timeSeconds": 270,
+          "rowCol": "---"
+        },
+        {
+          "username": "elijoot",
+          "rank": 4,
+          "timeSeconds": 601,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "comic-heartcontainer-9634",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "elijoot",
+          "rank": 1,
+          "timeSeconds": 73,
+          "rowCol": "---"
+        },
+        {
+          "username": "Roseatia",
+          "rank": 2,
+          "timeSeconds": 95,
+          "rowCol": "---"
+        },
+        {
+          "username": "bradyONE",
+          "rank": 3,
+          "timeSeconds": 148,
+          "rowCol": "---"
+        },
+        {
+          "username": "mathias8750",
+          "rank": 4,
+          "timeSeconds": 212,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "banzai-hylian-9321",
+      "version": "",
+      "type": "shortest",
+      "players": [
+        {
+          "username": "Roseatia",
+          "rank": 1,
+          "timeSeconds": 55,
+          "rowCol": "---"
+        },
+        {
+          "username": "bradyONE",
+          "rank": 2,
+          "timeSeconds": 57,
+          "rowCol": "---"
+        },
+        {
+          "username": "mathias8750",
+          "rank": 3,
+          "timeSeconds": 75,
+          "rowCol": "---"
+        },
+        {
+          "username": "elijoot",
+          "rank": 4,
+          "timeSeconds": 109,
           "rowCol": "---"
         }
       ]

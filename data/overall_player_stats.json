@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "all_bingo_activity.json.gz",
-  "raceCount": 13182,
-  "playerResultCount": 58311,
+  "raceCount": 13189,
+  "playerResultCount": 58336,
   "playerCount": 1268,
   "players": [
     {
@@ -1272,14 +1272,14 @@
     },
     {
       "player": "bradyONE",
-      "bingosEntered": 28,
-      "completions": 22,
+      "bingosEntered": 33,
+      "completions": 27,
       "forfeits": 6,
       "wins": 5,
-      "top3Finishes": 13,
-      "totalTimeSeconds": 10444,
-      "completionPercent": 78.57,
-      "winPercent": 17.86
+      "top3Finishes": 18,
+      "totalTimeSeconds": 11166,
+      "completionPercent": 81.82,
+      "winPercent": 15.15
     },
     {
       "player": "Brainman",
@@ -2966,14 +2966,14 @@
     },
     {
       "player": "elijoot",
-      "bingosEntered": 11,
-      "completions": 9,
+      "bingosEntered": 17,
+      "completions": 15,
       "forfeits": 2,
-      "wins": 0,
-      "top3Finishes": 0,
-      "totalTimeSeconds": 78288,
-      "completionPercent": 81.82,
-      "winPercent": 0.0
+      "wins": 1,
+      "top3Finishes": 2,
+      "totalTimeSeconds": 79642,
+      "completionPercent": 88.24,
+      "winPercent": 5.88
     },
     {
       "player": "elle_trees",
@@ -6332,14 +6332,14 @@
     },
     {
       "player": "Kurt",
-      "bingosEntered": 82,
+      "bingosEntered": 83,
       "completions": 73,
-      "forfeits": 9,
+      "forfeits": 10,
       "wins": 2,
       "top3Finishes": 43,
       "totalTimeSeconds": 473335,
-      "completionPercent": 89.02,
-      "winPercent": 2.44
+      "completionPercent": 87.95,
+      "winPercent": 2.41
     },
     {
       "player": "kyled103",
@@ -7135,14 +7135,14 @@
     },
     {
       "player": "mathias8750",
-      "bingosEntered": 112,
-      "completions": 104,
+      "bingosEntered": 118,
+      "completions": 110,
       "forfeits": 8,
-      "wins": 22,
-      "top3Finishes": 77,
-      "totalTimeSeconds": 315235,
-      "completionPercent": 92.86,
-      "winPercent": 19.64
+      "wins": 26,
+      "top3Finishes": 82,
+      "totalTimeSeconds": 315915,
+      "completionPercent": 93.22,
+      "winPercent": 22.03
     },
     {
       "player": "matttinthehat",
@@ -9731,14 +9731,14 @@
     },
     {
       "player": "Roseatia",
-      "bingosEntered": 126,
-      "completions": 116,
+      "bingosEntered": 132,
+      "completions": 122,
       "forfeits": 10,
-      "wins": 39,
-      "top3Finishes": 94,
-      "totalTimeSeconds": 322411,
-      "completionPercent": 92.06,
-      "winPercent": 30.95
+      "wins": 40,
+      "top3Finishes": 100,
+      "totalTimeSeconds": 323107,
+      "completionPercent": 92.42,
+      "winPercent": 30.3
     },
     {
       "player": "RoseWater",
@@ -10556,14 +10556,14 @@
     },
     {
       "player": "skepticole",
-      "bingosEntered": 331,
-      "completions": 299,
+      "bingosEntered": 332,
+      "completions": 300,
       "forfeits": 32,
-      "wins": 98,
-      "top3Finishes": 252,
-      "totalTimeSeconds": 1583477,
-      "completionPercent": 90.33,
-      "winPercent": 29.61
+      "wins": 99,
+      "top3Finishes": 253,
+      "totalTimeSeconds": 1588892,
+      "completionPercent": 90.36,
+      "winPercent": 29.82
     },
     {
       "player": "skippito",
