@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13189,
-  "playerResultCount": 58336,
-  "validTimedResultCount": 48026,
+  "raceCount": 13190,
+  "playerResultCount": 58338,
+  "validTimedResultCount": 48028,
   "types": [
     "BQ",
     "Challenge",
@@ -442412,6 +442412,25 @@
           "username": "elijoot",
           "rank": 4,
           "timeSeconds": 109,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "fortunate-poe-9109",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "skepticole",
+          "rank": 1,
+          "timeSeconds": 4879,
+          "rowCol": "---"
+        },
+        {
+          "username": "Kurt",
+          "rank": 2,
+          "timeSeconds": 5905,
           "rowCol": "---"
         }
       ]
