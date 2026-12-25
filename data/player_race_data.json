@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13190,
-  "playerResultCount": 58338,
-  "validTimedResultCount": 48028,
+  "raceCount": 13191,
+  "playerResultCount": 58340,
+  "validTimedResultCount": 48030,
   "types": [
     "BQ",
     "Challenge",
@@ -442431,6 +442431,25 @@
           "username": "Kurt",
           "rank": 2,
           "timeSeconds": 5905,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "chaotic-ganon-5607",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "skepticole",
+          "rank": 1,
+          "timeSeconds": 4785,
+          "rowCol": "---"
+        },
+        {
+          "username": "Kurt",
+          "rank": 2,
+          "timeSeconds": 5956,
           "rowCol": "---"
         }
       ]

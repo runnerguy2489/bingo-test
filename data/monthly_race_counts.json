@@ -1,5 +1,5 @@
 {
-  "totalRaces": 13190,
+  "totalRaces": 13191,
   "source": "all_bingo_activity.json.gz",
   "years": {
     "2026": [
@@ -49,7 +49,7 @@
       },
       {
         "month": "December",
-        "count": 27
+        "count": 28
       }
     ],
     "2025": [
