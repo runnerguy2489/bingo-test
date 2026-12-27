@@ -1,9 +1,9 @@
 {
   "source": "all_bingo_activity.json.gz",
-  "totalRaces": 13191,
-  "totalPlayerResults": 58340,
+  "totalRaces": 13193,
+  "totalPlayerResults": 58345,
   "uniquePlayers": 1246,
-  "averageEntrantsPerRace": 4.422712455462057,
+  "averageEntrantsPerRace": 4.422420980823164,
   "mostEntrantsInRace": 73,
   "mostEntrantsRace": {
     "raceId": 203214,
@@ -12,23 +12,23 @@
     "date": "2017-09-11T09:19",
     "raceUrl": "http://www.speedrunslive.com/races/result/203214"
   },
-  "completions": 48030,
+  "completions": 48035,
   "forfeits": 10310,
-  "completionRate": 0.823277339732602,
-  "totalTimeSeconds": 271811166,
-  "normalRaceCount": 10513,
-  "normalFinishCount": 40011,
-  "averageNormalFinishSeconds": 5816.536102571793,
-  "averageNormalFinishTime": "1:36:57",
-  "normalWinnerCount": 10509,
-  "averageNormalWinnerSeconds": 4946.476448758207,
+  "completionRate": 0.8232924843602708,
+  "totalTimeSeconds": 271835011,
+  "normalRaceCount": 10515,
+  "normalFinishCount": 40016,
+  "averageNormalFinishSeconds": 5816.405212914834,
+  "averageNormalFinishTime": "1:36:56",
+  "normalWinnerCount": 10511,
+  "averageNormalWinnerSeconds": 4946.299781181619,
   "averageNormalWinnerTime": "1:22:26",
-  "normalBingoBlanks": 5061,
-  "normalBingoBlanksV7Plus": 3714,
+  "normalBingoBlanks": 5066,
+  "normalBingoBlanksV7Plus": 3719,
   "raceTypes": [
     {
       "type": "normal",
-      "count": 10513
+      "count": 10515
     },
     {
       "type": "short",
@@ -130,7 +130,7 @@
     },
     {
       "version": "10.6",
-      "count": 557
+      "count": 559
     },
     {
       "version": "8.4",

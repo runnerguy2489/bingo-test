@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "sourceFile": "all_bingo_activity.json.gz",
-  "raceCount": 13191,
-  "playerResultCount": 58340,
-  "validTimedResultCount": 48030,
+  "raceCount": 13193,
+  "playerResultCount": 58345,
+  "validTimedResultCount": 48035,
   "types": [
     "BQ",
     "Challenge",
@@ -442450,6 +442450,50 @@
           "username": "Kurt",
           "rank": 2,
           "timeSeconds": 5956,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "swag-hammer-0765",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "tob3000",
+          "rank": 1,
+          "timeSeconds": 3908,
+          "rowCol": "---"
+        },
+        {
+          "username": "skepticole",
+          "rank": 2,
+          "timeSeconds": 4748,
+          "rowCol": "---"
+        },
+        {
+          "username": "Kurt",
+          "rank": 3,
+          "timeSeconds": 6211,
+          "rowCol": "---"
+        }
+      ]
+    },
+    {
+      "raceId": "eager-ingo-9705",
+      "version": "10.6",
+      "type": "normal",
+      "players": [
+        {
+          "username": "tob3000",
+          "rank": 1,
+          "timeSeconds": 4128,
+          "rowCol": "---"
+        },
+        {
+          "username": "skepticole",
+          "rank": 2,
+          "timeSeconds": 4850,
           "rowCol": "---"
         }
       ]
